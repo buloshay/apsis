@@ -1,0 +1,566 @@
+{
+  "production_files": 135,
+  "production_total_lines": 106602,
+  "production_code_lines": 85555,
+  "test_files": 7,
+  "test_total_lines": 3182,
+  "all_swift_lines": 109784,
+  "cn_doc_coverage_pct": 100.0,
+  "types_total": 695,
+  "types_with_cn_doc": 695,
+  "pub_members_doc_pct": 100.0,
+  "pub_members_total": 3966,
+  "pub_members_cn_doc": 3966,
+  "duplicate_block_count": 120,
+  "duplicate_ratio_pct": 1.4,
+  "stub_files": [],
+  "ui_cjk_leak_count": 0,
+  "ui_cjk_leaks": [],
+  "unchecked_sendable_count": 0,
+  "unchecked_sendables": [],
+  "missing_type_docs": [],
+  "missing_pub_docs": [],
+  "modules": {
+    "Sources/App/ApsisApp.swift": {
+      "files": 1,
+      "total": 56,
+      "code": 40,
+      "doc_comments": 11,
+      "reg_comments": 0,
+      "blank": 5
+    },
+    "Sources/App/ApsisAppCoordinator.swift": {
+      "files": 1,
+      "total": 463,
+      "code": 326,
+      "doc_comments": 71,
+      "reg_comments": 9,
+      "blank": 57
+    },
+    "Sources/App/ApsisAppIntents.swift": {
+      "files": 1,
+      "total": 257,
+      "code": 160,
+      "doc_comments": 72,
+      "reg_comments": 0,
+      "blank": 25
+    },
+    "Sources/App/ApsisCommandPaletteView.swift": {
+      "files": 1,
+      "total": 611,
+      "code": 513,
+      "doc_comments": 52,
+      "reg_comments": 0,
+      "blank": 46
+    },
+    "Sources/App/ApsisDependencyContainer.swift": {
+      "files": 1,
+      "total": 224,
+      "code": 162,
+      "doc_comments": 41,
+      "reg_comments": 3,
+      "blank": 18
+    },
+    "Sources/App/ApsisRootShellView.swift": {
+      "files": 1,
+      "total": 789,
+      "code": 683,
+      "doc_comments": 26,
+      "reg_comments": 7,
+      "blank": 73
+    },
+    "Sources/Core/Architecture": {
+      "files": 5,
+      "total": 2230,
+      "code": 1586,
+      "doc_comments": 496,
+      "reg_comments": 0,
+      "blank": 148
+    },
+    "Sources/Core/CelestialGeometryEngine": {
+      "files": 5,
+      "total": 7635,
+      "code": 5816,
+      "doc_comments": 1197,
+      "reg_comments": 87,
+      "blank": 535
+    },
+    "Sources/Core/Domain": {
+      "files": 8,
+      "total": 5236,
+      "code": 3411,
+      "doc_comments": 1454,
+      "reg_comments": 0,
+      "blank": 371
+    },
+    "Sources/Core/FeynmanEngine": {
+      "files": 7,
+      "total": 7126,
+      "code": 5780,
+      "doc_comments": 728,
+      "reg_comments": 90,
+      "blank": 528
+    },
+    "Sources/Core/OpticsEngine": {
+      "files": 5,
+      "total": 7210,
+      "code": 5641,
+      "doc_comments": 1019,
+      "reg_comments": 61,
+      "blank": 489
+    },
+    "Sources/Core/OrbitalEngine": {
+      "files": 5,
+      "total": 8148,
+      "code": 6276,
+      "doc_comments": 1196,
+      "reg_comments": 68,
+      "blank": 608
+    },
+    "Sources/Core/Persistence": {
+      "files": 3,
+      "total": 1287,
+      "code": 869,
+      "doc_comments": 296,
+      "reg_comments": 11,
+      "blank": 111
+    },
+    "Sources/Core/Sensory": {
+      "files": 1,
+      "total": 704,
+      "code": 467,
+      "doc_comments": 171,
+      "reg_comments": 0,
+      "blank": 66
+    },
+    "Sources/Core/WidgetBridge": {
+      "files": 1,
+      "total": 274,
+      "code": 201,
+      "doc_comments": 43,
+      "reg_comments": 0,
+      "blank": 30
+    },
+    "Sources/Curriculum/ApsisCurriculumCatalog.swift": {
+      "files": 1,
+      "total": 736,
+      "code": 548,
+      "doc_comments": 131,
+      "reg_comments": 0,
+      "blank": 57
+    },
+    "Sources/Curriculum/Module1KeplerianOrbitsCurriculum.swift": {
+      "files": 1,
+      "total": 1064,
+      "code": 1019,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/Curriculum/Module2SpaceflightManeuversCurriculum.swift": {
+      "files": 1,
+      "total": 1060,
+      "code": 1015,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/Curriculum/Module3SeasonsGeometryCurriculum.swift": {
+      "files": 1,
+      "total": 1061,
+      "code": 1016,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/Curriculum/Module4MoonTidesEclipsesCurriculum.swift": {
+      "files": 1,
+      "total": 1061,
+      "code": 1016,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/Curriculum/Module5ApparentSkyCurriculum.swift": {
+      "files": 1,
+      "total": 1060,
+      "code": 1015,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/Curriculum/Module6TelescopesOpticsCurriculum.swift": {
+      "files": 1,
+      "total": 1060,
+      "code": 1015,
+      "doc_comments": 31,
+      "reg_comments": 0,
+      "blank": 14
+    },
+    "Sources/DesignSystem/Components": {
+      "files": 9,
+      "total": 3749,
+      "code": 3044,
+      "doc_comments": 292,
+      "reg_comments": 29,
+      "blank": 384
+    },
+    "Sources/DesignSystem/Decorators": {
+      "files": 5,
+      "total": 1462,
+      "code": 1090,
+      "doc_comments": 201,
+      "reg_comments": 9,
+      "blank": 162
+    },
+    "Sources/DesignSystem/Tokens": {
+      "files": 6,
+      "total": 1905,
+      "code": 1138,
+      "doc_comments": 510,
+      "reg_comments": 1,
+      "blank": 256
+    },
+    "Sources/Features/CelestialLab": {
+      "files": 10,
+      "total": 11804,
+      "code": 10054,
+      "doc_comments": 679,
+      "reg_comments": 169,
+      "blank": 902
+    },
+    "Sources/Features/FeynmanStudio": {
+      "files": 9,
+      "total": 9254,
+      "code": 7614,
+      "doc_comments": 691,
+      "reg_comments": 74,
+      "blank": 875
+    },
+    "Sources/Features/ObservatoryAtlas": {
+      "files": 9,
+      "total": 5215,
+      "code": 4315,
+      "doc_comments": 414,
+      "reg_comments": 31,
+      "blank": 455
+    },
+    "Sources/Features/OpticsLab": {
+      "files": 10,
+      "total": 9403,
+      "code": 7868,
+      "doc_comments": 646,
+      "reg_comments": 96,
+      "blank": 793
+    },
+    "Sources/Features/OrbitalWorkbench": {
+      "files": 11,
+      "total": 10172,
+      "code": 8380,
+      "doc_comments": 632,
+      "reg_comments": 182,
+      "blank": 978
+    },
+    "Sources/Features/RecallAnalytics": {
+      "files": 8,
+      "total": 3233,
+      "code": 2683,
+      "doc_comments": 226,
+      "reg_comments": 30,
+      "blank": 294
+    },
+    "Tests/ApsisTests/ArchitectureAndPersistenceTests.swift": {
+      "files": 1,
+      "total": 1088,
+      "code": 849,
+      "doc_comments": 63,
+      "reg_comments": 55,
+      "blank": 121
+    },
+    "Tests/ApsisTests/CelestialGeometryEngineTests.swift": {
+      "files": 1,
+      "total": 421,
+      "code": 334,
+      "doc_comments": 15,
+      "reg_comments": 26,
+      "blank": 46
+    },
+    "Tests/ApsisTests/FeynmanAndCurriculumTests.swift": {
+      "files": 1,
+      "total": 388,
+      "code": 298,
+      "doc_comments": 18,
+      "reg_comments": 25,
+      "blank": 47
+    },
+    "Tests/ApsisTests/OpticsEngineTests.swift": {
+      "files": 1,
+      "total": 436,
+      "code": 331,
+      "doc_comments": 30,
+      "reg_comments": 24,
+      "blank": 51
+    },
+    "Tests/ApsisTests/OrbitalEngineTests.swift": {
+      "files": 1,
+      "total": 549,
+      "code": 448,
+      "doc_comments": 24,
+      "reg_comments": 23,
+      "blank": 54
+    },
+    "Tests/ApsisUITests/ApsisLaunchUITests.swift": {
+      "files": 1,
+      "total": 181,
+      "code": 130,
+      "doc_comments": 30,
+      "reg_comments": 0,
+      "blank": 21
+    },
+    "Tests/ApsisUITests/ApsisObservatoryUITests.swift": {
+      "files": 1,
+      "total": 119,
+      "code": 82,
+      "doc_comments": 21,
+      "reg_comments": 0,
+      "blank": 16
+    },
+    "WidgetExtension/ApsisWidgetBundle.swift": {
+      "files": 1,
+      "total": 89,
+      "code": 54,
+      "doc_comments": 28,
+      "reg_comments": 0,
+      "blank": 7
+    },
+    "WidgetExtension/ApsisWidgetTimelineSupport.swift": {
+      "files": 1,
+      "total": 308,
+      "code": 211,
+      "doc_comments": 68,
+      "reg_comments": 0,
+      "blank": 29
+    },
+    "WidgetExtension/DailyIntuitionWidget.swift": {
+      "files": 1,
+      "total": 165,
+      "code": 123,
+      "doc_comments": 19,
+      "reg_comments": 0,
+      "blank": 23
+    },
+    "WidgetExtension/NextTeachBackWidget.swift": {
+      "files": 1,
+      "total": 307,
+      "code": 256,
+      "doc_comments": 19,
+      "reg_comments": 4,
+      "blank": 28
+    },
+    "WidgetExtension/OrbitalMasteryWidget.swift": {
+      "files": 1,
+      "total": 184,
+      "code": 150,
+      "doc_comments": 19,
+      "reg_comments": 0,
+      "blank": 15
+    }
+  },
+  "sample_duplicates": [
+    {
+      "hash": "d696dd7f7774",
+      "occurrences": [
+        [
+          "Sources/DesignSystem/Components/DeltaVThrottleSlider.swift",
+          295
+        ],
+        [
+          "Sources/DesignSystem/Components/OrbitalDialControl.swift",
+          258
+        ]
+      ]
+    },
+    {
+      "hash": "099caf99813f",
+      "occurrences": [
+        [
+          "Sources/DesignSystem/Components/DeltaVThrottleSlider.swift",
+          296
+        ],
+        [
+          "Sources/DesignSystem/Components/OrbitalDialControl.swift",
+          259
+        ]
+      ]
+    },
+    {
+      "hash": "e31e1cfba0f3",
+      "occurrences": [
+        [
+          "Sources/DesignSystem/Components/DeltaVThrottleSlider.swift",
+          297
+        ],
+        [
+          "Sources/DesignSystem/Components/OrbitalDialControl.swift",
+          260
+        ]
+      ]
+    },
+    {
+      "hash": "9d036e61b6d7",
+      "occurrences": [
+        [
+          "Sources/DesignSystem/Components/DeltaVThrottleSlider.swift",
+          298
+        ],
+        [
+          "Sources/DesignSystem/Components/OrbitalDialControl.swift",
+          261
+        ]
+      ]
+    },
+    {
+      "hash": "9cb88530eace",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          546
+        ],
+        [
+          "Sources/Features/OrbitalWorkbench/OrbitalCanvasRenderer.swift",
+          990
+        ]
+      ]
+    },
+    {
+      "hash": "4efb1f43af19",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          547
+        ],
+        [
+          "Sources/Features/OrbitalWorkbench/OrbitalCanvasRenderer.swift",
+          991
+        ]
+      ]
+    },
+    {
+      "hash": "e1947bf87ba4",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          548
+        ],
+        [
+          "Sources/Features/OrbitalWorkbench/OrbitalCanvasRenderer.swift",
+          992
+        ]
+      ]
+    },
+    {
+      "hash": "6b558b15e76f",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          549
+        ],
+        [
+          "Sources/Features/OrbitalWorkbench/OrbitalCanvasRenderer.swift",
+          993
+        ]
+      ]
+    },
+    {
+      "hash": "aa193e1eaaaf",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          550
+        ],
+        [
+          "Sources/Features/OrbitalWorkbench/OrbitalCanvasRenderer.swift",
+          994
+        ]
+      ]
+    },
+    {
+      "hash": "3b003c620529",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          834
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1202
+        ]
+      ]
+    },
+    {
+      "hash": "06286dcbddd0",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          835
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1203
+        ]
+      ]
+    },
+    {
+      "hash": "87d867049f5f",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          836
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1204
+        ]
+      ]
+    },
+    {
+      "hash": "2feda495a9d5",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          837
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1205
+        ]
+      ]
+    },
+    {
+      "hash": "f8c648005579",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          840
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1208
+        ]
+      ]
+    },
+    {
+      "hash": "607981bea80c",
+      "occurrences": [
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          846
+        ],
+        [
+          "Sources/Core/OrbitalEngine/OrbitalIntegrators.swift",
+          1214
+        ]
+      ]
+    }
+  ]
+}

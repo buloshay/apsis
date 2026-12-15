@@ -1,0 +1,2146 @@
+{
+  "build_status": "SUCCEEDED (R16 iPhone 17 + iPad A16)",
+  "test_status": "40/40 PASS on iPhone 17 & iPad (A16) [29 unit + 11 UI] (R16)",
+  "rounds": [
+    {
+      "piece": "Piece 1: Core Physics, Astronomy, Optics, Feynman, DesignSystem & Curriculum",
+      "round": 1,
+      "verdict": "FAIL",
+      "comparison": "Code Critic Audit vs AGENTS.md",
+      "biggest_gap": "Backup SHA-256 gap, repository canonical JSON mismatch, try? swallows, integrator OCP bypass, state machine mutability/guards, 7/9 celestial fault no-ops, hardcoded TIR/eclipse durations, Audience switch, Ephemeris Ivory WCAG <4.5:1.",
+      "action_taken": "Dispatched 6 parallel surgical fixers across all core modules."
+    },
+    {
+      "piece": "Piece 1: Core Physics, Astronomy, Optics, Feynman, DesignSystem & Curriculum",
+      "round": 2,
+      "verdict": "FAIL",
+      "comparison": "Code Re-Audit vs AGENTS.md",
+      "biggest_gap": "Remaining try? in ConicSurfaceRayTracer/Sellmeier/AstrodynamicsManeuverPlanner + perigee normal sign bug in optimizeCombinedTransferAndPlaneChange.",
+      "action_taken": "Fixed all try? calls, perigee -vt1*sin(bestTheta1) normal, canonical JSON export, and hex scanner validation; 28/28 tests pass on both simulators."
+    },
+    {
+      "piece": "Piece 1: Core Physics, Astronomy, Optics, Feynman, DesignSystem & Curriculum",
+      "round": 3,
+      "verdict": "PASS",
+      "comparison": "Dual-Simulator 28/28 + Zero-try? + WCAG 4.5:1 Gate",
+      "biggest_gap": "Zero Piece 1 code defects (Wave 2 UI & App Assembly pending for >80k LOC gate).",
+      "action_taken": "Graduated to Wave 2 UI Workbenches."
+    },
+    {
+      "piece": "Piece 2: Observatory Atlas & Widgets (R1)",
+      "round": 1,
+      "verdict": "FAIL (0/4 Blind vs Sky Guide & Brilliant)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Uneven KPI badge heights (63%Cal 85% spacing collision, 0/36lit), truncated search bar & scope pills, hero CTAs below fold on iPhone, dock bleed, redundant iPad theme toggle, ViewModel->Repository LoD bypass.",
+      "action_taken": "Dispatching DesignSystem + ObservatoryAtlas Round-2 surgical fixers."
+    },
+    {
+      "piece": "Piece 3: Orbital Workbench (R1)",
+      "round": 1,
+      "verdict": "FAIL (1/4 Blind: Won iPhone Dark, Lost 3)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "5th segmented tab 'Faults' clipped at right edge, '... · e...' header truncation, Pe/BURN callouts hitting Earth/velocity arrow, Lambert & transfer physics directly in View.body & ViewModel LoD bypass.",
+      "action_taken": "Dispatching OrbitalWorkbench Round-2 visual + Facade/SRP fixer."
+    },
+    {
+      "piece": "Piece 4: Celestial Lab (R1)",
+      "round": 1,
+      "verdict": "WIN (4/4 Blind) — BLOCKED BY AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Won all 4 blind pairs; blocking defects: circular rim clipping (OMEDA/URSA/Arctu), Vega/M57 & S/SAGITTARIUS overlaps, Air 34'/29.5d edge clip, strategy/EoT physics in Views, 3 doc tag gaps.",
+      "action_taken": "Dispatching CelestialLab Round-2 circular-clip & Facade/doc fixer."
+    },
+    {
+      "piece": "Piece 5: Optics Lab (R1)",
+      "round": 1,
+      "verdict": "FAIL (0/4 Blind vs Sky Guide & Brilliant)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Toolbar/telemetry HUD horizontal overflow (Sol/STREHL 0.9 clipped), PARAXIAL bisected by green sensor line, N-BK7 on aperture T-cap, ChromaticFocalShiftCurveCard running ray tracer in View.body.",
+      "action_taken": "Dispatching OpticsLab Round-2 toolbar/HUD + Facade fixer."
+    },
+    {
+      "piece": "Piece 6: Feynman Studio (R1)",
+      "round": 1,
+      "verdict": "FAIL (0/4 Blind vs Sky Guide & Brilliant)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "iPhone pushes Stage 4 Teach-Back UI below fold, km/s line break, UNLOCKS chip clipping, iPad subscore tile truncation (AUDIENCE CLARI...), ClarityRing crowding, View.body tokenizer/lexicon LoD bypass.",
+      "action_taken": "Dispatching FeynmanStudio Round-2 above-the-fold + Facade fixer."
+    },
+    {
+      "piece": "Piece 7: Recall Analytics & FSRS (R1)",
+      "round": 1,
+      "verdict": "FAIL (0/4 Blind vs Sky Guide & Brilliant)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Active recall card title clipped (Why Moon Phases Aren't Ea...), 'Drafting' footer on cadence gauge, ragged 2x2 pills, <860pt breaking iPad portrait two-column, dock bleed.",
+      "action_taken": "Dispatching RecallAnalytics Round-2 layout + Facade fixer."
+    },
+    {
+      "piece": "Piece 2: Observatory Atlas & Widgets (R2)",
+      "round": 2,
+      "verdict": "FAIL (2/4 Blind: Won iPad x2, Lost iPhone x2)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "iPhone hero 3 mid-word truncations (handhe..., ceili..., Celesti...) + Constellation header behind dock; iPad 2-col at >=540pt pushes CTAs below fold + sidebar truncates Observ.../FSRS & Calibr.../Command Pal...; Almanac View SRP/LoD & sub-44pt buttons.",
+      "action_taken": "Queued R3 shell sidebar fix + ObservatoryAtlas polish."
+    },
+    {
+      "piece": "Piece 3: Orbital Workbench (R2)",
+      "round": 2,
+      "verdict": "WIN (4/4 Blind) — BLOCKED BY AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Won all 4 blind pairs; blocking defects: discarded undo/redo Tasks in ViewModel, iPhone MISSION CATALOG header wrap/clip + redundant Undo/Redo bar pushing sliders off-screen, iPad sidebar truncations.",
+      "action_taken": "Queued R3 shell sidebar fix + OrbitalWorkbench polish."
+    },
+    {
+      "piece": "Piece 4: Celestial Lab (R2)",
+      "round": 2,
+      "verdict": "FAIL (3/4 Blind: Lost iPad Dark)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Self-collision rect check in SkyDomeCanvasView drops bright star & Messier labels (and starves iPhone labels); proxy.size.width < 860 top padding mismatch creates 48pt iPad dead gap; sidebar truncations.",
+      "action_taken": "Queued R3 shell sidebar fix + SkyDome label self-exclusion fix."
+    },
+    {
+      "piece": "Piece 5: Optics Lab (R2)",
+      "round": 2,
+      "verdict": "WIN (4/4 Blind) — BLOCKED BY AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Won all 4 blind pairs; blocking defects: Z 602.1 mm chip hidden behind CAUSTIC LOUPE on iPad & over SENSOR tail on iPhone, axis ticks colliding at 0/150/300/450, View-layer Bessel/Fresnel/MTF bypass, 6x ViewModel snapshot duplication, sidebar truncations.",
+      "action_taken": "Queued R3 shell sidebar fix + OpticsLab polish."
+    },
+    {
+      "piece": "Piece 6: Feynman Studio (R2)",
+      "round": 2,
+      "verdict": "FAIL (1/4 Blind: Won iPhone Dark, Lost 3)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "iPad 3-col squeeze at >=540pt produces 344pt center column with 10+ truncations & duplicate Clarity cards; Mission Peer clipped in segmented control; Non-Circular Mechanism 4-line wrap; sub-44pt buttons; dock slicing subscores on iPhone.",
+      "action_taken": "Queued R3 shell sidebar fix + FeynmanStudio polish."
+    },
+    {
+      "piece": "Piece 7: Recall Analytics & FSRS (R2)",
+      "round": 2,
+      "verdict": "WIN (4/4 Blind) — BLOCKED BY AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Won all 4 blind pairs; blocking defects: AUDIENCE: C... truncation, y=100% plot dot hitting upper border & y=x label, \"1 bets\", dangling · Gap 15%, iPhone/iPad confidence buttons pushed below fold, sidebar truncations.",
+      "action_taken": "Queued R3 shell sidebar fix + RecallAnalytics polish."
+    },
+    {
+      "piece": "Piece 2: Observatory Atlas & Widgets (R3)",
+      "round": 3,
+      "verdict": "PASS (3/4 Blind: Won iPhone x2, iPad Dark)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "CODE_AUDIT: CLEAN, 0 blocking defects. Only lost ipad_light blind pick to bar.",
+      "action_taken": "GRADUATED (PASS). No code changes needed."
+    },
+    {
+      "piece": "Piece 3: Orbital Workbench (R3)",
+      "round": 3,
+      "verdict": "PASS (4/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "CODE_AUDIT: CLEAN, 0 blocking defects across all 4 viewports/themes.",
+      "action_taken": "GRADUATED (PASS). No code changes needed."
+    },
+    {
+      "piece": "Piece 4: Celestial Lab (R3)",
+      "round": 3,
+      "verdict": "WIN (4/4 Blind) — FAIL VISUAL",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "CODE_AUDIT: CLEAN. iPad CELESTIAL EQUATOR bisected by equator/meridian/star; iPhone Vega & M13 hit mag > 2.2 faint stars + ECLIPTIC grazes curve.",
+      "action_taken": "Queued R4 SkyDomeCanvasView fix (full star seed rects, meridian avoidance, capsule label halo)."
+    },
+    {
+      "piece": "Piece 5: Optics Lab (R3)",
+      "round": 3,
+      "verdict": "WIN (4/4 Blind) — FAIL CODE AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Inline spherical sagitta math in drawSphericalReferenceCurve; unused opticalZMM, snapConicSurfacePreset, isLoading, undoCount, redoCount; ASPERICITY typo + um unit.",
+      "action_taken": "Queued R4 OpticsDomainModels sagitta helper, dead-code removal, and copy cleanup."
+    },
+    {
+      "piece": "Piece 6: Feynman Studio (R3)",
+      "round": 3,
+      "verdict": "WIN (4/4 Blind) — FAIL VISUAL",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "CODE_AUDIT: CLEAN. iPad DIAGNOSTIC PROSE 4th legend pill (CIRCULAR L) & 4th span chip (Orbitin) clipped; iPhone bottom caption bleed behind dock; iPad Light disabled Undo/Redo low contrast.",
+      "action_taken": "Queued R4 ProseChipFlowLayout wrapping, disabled button contrast boost, and stronger dock scrim."
+    },
+    {
+      "piece": "Piece 7: Recall Analytics & FSRS (R3)",
+      "round": 3,
+      "verdict": "FAIL (3/4 Blind: Lost iPhone Light) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "iPhone Light Spaced Recall & Calibrati... truncation; unused horizontalSizeClass in 2 views; Perfect Calibration (y = x) parenthesis close to diagonal/stem.",
+      "action_taken": "Queued R4 2-row compact header, dead property cleanup, calibration tag adjustment, and docstring."
+    },
+    {
+      "piece": "Piece 4: Celestial Lab (R4)",
+      "round": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT/CANVAS",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "HORIZON near dashed ECLIPTIC on 393pt; dropped Sun/star labels on compact dome; ANDROMEDA crosses segment; kind.rawValue leak; inline precession math in sheet; dead ViewModel props; ViewModel->View helper call; <44pt buttons.",
+      "action_taken": "Queued R5 clean-sweep fix (all-curve/segment repulsion, forced Sun fallback, Facade precession helper, displayTitle, >=44pt buttons)."
+    },
+    {
+      "piece": "Piece 5: Optics Lab (R4)",
+      "round": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL CODE AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "0 visual defects. 4 inline formula computations inside sub-panel Views (depth of focus, diffraction cutoff, bucket area/max mag, Dawes limit).",
+      "action_taken": "Queued R5 OpticsBenchFacade formula extraction."
+    },
+    {
+      "piece": "Piece 6: Feynman Studio (R4)",
+      "round": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL CODE AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "0 blocking visual defects. IntuitionBetCardView ViewThatFits wrapping ForEach; InlineHighlightedProseView dismiss button 32x32 (<44pt).",
+      "action_taken": "Queued R5 ConfidencePillFlowLayout replacement and 44pt dismiss button fix."
+    },
+    {
+      "piece": "Piece 7: Recall Analytics & FSRS (R4)",
+      "round": 4,
+      "verdict": "PASS (4/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "CODE_AUDIT: CLEAN, 0 blocking defects across all 4 viewports/themes.",
+      "action_taken": "GRADUATED (PASS). No code changes needed."
+    },
+    {
+      "piece": "Piece 4: Celestial Lab (R5)",
+      "round": 5,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT/CANVAS",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Altair hits Equator/Meridian & VIRGO hits Horizon; Sun-adjacent planets dropped on compact dome; brokenParameterKey raw leak + observatory preset first-word chop; Facade harmonic EoT bypasses engine; sub-44pt buttons.",
+      "action_taken": "Queued R6 clean-sweep fix."
+    },
+    {
+      "piece": "Piece 5: Optics Lab (R5)",
+      "round": 5,
+      "verdict": "WIN (4/4 Blind) — FAIL CODE AUDIT",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "0 visual defects. OpticsBenchFacade.makeUndoableMutationCommand omits refineAutoFocus; verification strings use 'um'; MTFSample/EEFPoint missing 3-tag CN header; profiles[0] unguarded.",
+      "action_taken": "Queued R6 4-item facade/audit fix."
+    },
+    {
+      "piece": "Piece 6: Feynman Studio (R5)",
+      "round": 5,
+      "verdict": "WIN (3/4 Blind: Lost iPhone Light) — FAIL AUDIT/CONTRAST",
+      "comparison": "4 Pairs (iphone/ipad × dark/light)",
+      "biggest_gap": "Task cancellation/staleness race in selectAudience/evaluateTeachBackDraft/debounce; inkMuted WCAG <4.5:1 on surfaces; 6 stacked cards push Diagnostic Prose below 393pt iPhone fold.",
+      "action_taken": "Queued R6 Task-handle cancellation, WCAG inkMuted fix, and compact above-fold TeachBack layout."
+    },
+    {
+      "round": 6,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 3,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "3/4 blind wins (lost iphone_dark to bar due to Air/91d capsule edge clipping at >=44pt). Flagged SkyDome alwaysDrawFallback line overlaps, equirectangular projection inside View, CRUX 0.40 contrast, LST/AIM height mismatch, and 393pt sub-lab clipping."
+    },
+    {
+      "round": 6,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "4/4 blind wins! Code audit caught silent catch in makeUndoableMutationCommand, incrementExplorationCount=false on undoable edits vs applyLessonSeed setup inflation, unguarded [0] in OpticalEyepieceFOVSimulatorView, g/cm3 units, and MagnifyGesture snap."
+    },
+    {
+      "round": 6,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "4/4 blind wins! Visual/code audit caught 2-line iPhone DIAGNOSTIC PROSE truncation ('inward at 88%') due to missing .fixedSize(horizontal: false, vertical: true), unguarded async stage/autosave handlers in FeynmanStudioViewModel, and 4.30:1 compact OBSERVED/EXPECTED pill contrast in FaultAutopsyStageView."
+    },
+    {
+      "round": 7,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "4/4 blind wins! FAIL on 393pt compact Sky Dome (~206pt diameter starves planet/constellation labels and E badge overlaps Sun disc), drawSkyApertureBackground L531 raw alt/90 math, drawMessierLabels 0.48 opacity, and unwrapped sub-lab HStack headers."
+    },
+    {
+      "round": 7,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "4/4 blind wins! FAIL on invalid SF Symbol 'prism' leaving Glass tab iconless, 4 missing 'mm' unit spaces, 34pt vs 44pt floating buttons, redundant double snapshot on undoable edits, and eyepieceFocalLengthMM sync."
+    },
+    {
+      "round": 7,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 1,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "1/4 blind wins (won ipad_light). Core R7 code audit PASSED, but FAIL visually on compact iPhone 7-card vertical stacking squeezing DIAGNOSTIC PROSE above dock and corner-tick brackets crowding header text across iPhone/iPad."
+    },
+    {
+      "round": 8,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "4/4 blind wins! Visual sky dome & controls clean; FAIL on CelestialLabViewModel setAxialObliquity/setLunarInclination stale activeFaultOverrides bug, compact LST 60-min hour-rollover bug, compact header leading alignment, and remaining unwrapped sub-lab ViewThatFits headers."
+    },
+    {
+      "round": 8,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 2,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "2/4 blind wins (won ipad_dark & ipad_light; camera.filters icon crisp!). Lost iPhone blind picks due to Solver right-edge border clip after 44pt undoRedo expansion; also expand spectralFilterBar to 44pt and clear PUPIL MASK stem overlap on iPad."
+    },
+    {
+      "round": 8,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        }
+      ],
+      "wins": 0,
+      "total": 4,
+      "verdict": "FAIL",
+      "critic_summary": "0/4 blind wins (FAIL on ClarityRingGauge CLARITY-stroke collision at 54pt, summaryVerdict 2-line truncation 'action...', bottom dock prose cutoff/ghosting, mid-word chip 'Eart...', and selectLesson clearing undoStack before loadSession succeeds)."
+    },
+    {
+      "round": 9,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "CEL-FAULT-10 lacks live rig control & desyncs nodal vs cone views; Lunar shadow cone bleeds into DISK ALIGN preview; applyLessonSeed & restoreMemento state leaks; Vernier needle bleed & rim-clipped stars.",
+      "action_taken": "Queued R10 Celestial fix (CEL-FAULT-10 live bridge, clip & shadow opacity in EclipseAndTidesLabView, clean seed/memento reset, Vernier pill layering).",
+      "critic_summary": "4/4 blind wins (6cc2dca0). Visuals strong; blocked on CEL-FAULT-10 Verify Live Rig, Lunar Cone bleed into DISK ALIGN, seed/memento leaks, Vernier needle bleed, rim stars."
+    },
+    {
+      "round": 9,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "<44pt touch targets on apsisOpticsSelectablePillChrome/inspector/panel buttons; silent catch in recomputeDoubletSolver + missing root/sheet error banner; unchecked Task.isCancelled; non-finite mapper guard & boolean directNumericRepairCard slider; Canvas/body Bessel/Fresnel compute; compact dock overlap.",
+      "action_taken": "Queued R10 Optics fix (>=44pt targets, surface solver errors & cancellation guards, coordinate/EEF/chromatic numerical hardening, precomputed caches, dock clearance).",
+      "critic_summary": "4/4 blind wins (e9270d83). Visuals won all 4; blocked on <44pt subpanel pills/buttons, Task.isCancelled & error surfacing, mapper/facade numerical hardening, Canvas Bessel compute."
+    },
+    {
+      "round": 9,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "ClarityRingGauge 100% wrapping on compact rings; async saveTeachBackDraft overwrite race & undo commandMutationDepth across await; iPad portrait ViewThatFits gauge collapse & PASS >= ASCII; inkMuted contrast & locked stepper light contrast; dead collapsedStageSummaryBanner.",
+      "action_taken": "Queued R10 Feynman fix (100% scaleLimit on ClarityRingGauge, cancellation/token races in ViewModel, constrained iPad ViewThatFits & Unicode >=, inkSecondary contrast, dead code removal).",
+      "critic_summary": "4/4 blind wins (ceeb89e9). Huge turnaround (0/4 -> 4/4)! Blocked on 100% gauge scale, ViewModel session overwrite races, iPad ViewThatFits, contrast labels, dead collapsedStageSummaryBanner."
+    },
+    {
+      "round": 10,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "applyLessonSeed stale rig/target leak; CEL-FAULT-10 cross-view desync across node/separation/Auto Nodes; restoreMemento preset overwrite; Light-mode planet/pole pill WCAG <4.5:1; dial/slider 45/12 silent clamping; <44pt NOW/projection hit widths; DragGesture.onChanged run inflation.",
+      "action_taken": "Handing back to plan mode for clean-sweep R11 fixes.",
+      "critic_summary": "4/4 blind wins (8a9ff606). Visuals strong (minor compact filter-bar tightness / iPad toolbar wrap); blocked on 7 concrete code/WCAG/state defects."
+    },
+    {
+      "round": 10,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "formattedFaultParameterTitle mismatched keys & raw key leak; elementRowCard <44pt height; undo/redo/load cancellation gaps; PresetComparisonMatrixSheetView missing error banner; Canvas/body Bessel/MTF/EEF/sagitta compute; Light WCAG contrast (.caF2/.nF2/ruler/SENSOR); facade isFinite guards.",
+      "action_taken": "Handing back to plan mode for clean-sweep R11 fixes.",
+      "critic_summary": "4/4 blind wins (8551c3e3). Visuals won all 4 (minor compact bottom clearance / toolbar gap); blocked on 7 concrete code/WCAG/concurrency defects."
+    },
+    {
+      "round": 10,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 3,
+      "total": 4,
+      "verdict": "WIN (3/4 Blind: Lost iPhone Light) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "selectAudience self-cancellation bug; undo/redo CommandHistoryStack concurrency race; applyLoadedSession stale evaluatedProseSnapshot offsets; .disabled(true) dimming washes out 5. Mastered contrast; ClarityRingGauge Dynamic Type overflow & misleading 'Clear' at 63% circular logic; naive sentence splitting.",
+      "action_taken": "Handing back to plan mode for clean-sweep R11 fixes.",
+      "critic_summary": "3/4 blind wins (307a5aa5, lost iphone_light to bar on 5. Mastered contrast + bezel stacking). Blocked on 6 concrete code/concurrency/WCAG defects."
+    },
+    {
+      "round": 11,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "OrbitalDialControl fineStep quantized by coarse step; DeltaVThrottleSlider 24x24 reset & unreachable 0.0167/1.0 detents; per-tick exploration inflation; EoT breakdown ignoring CEL-FAULT-04 toggles; Lunar cone clamp + DISK ALIGN clip; node override & refraction badge sync; ExpandedStarAndPlanetaryCatalog L699 docs.",
+      "action_taken": "Handing back to plan mode for clean-sweep R12 convergence fixes.",
+      "critic_summary": "4/4 blind wins (f5683f30). Toolbar/visuals crisp; blocked on OrbitalDialControl fineStep, DeltaVThrottleSlider 24pt reset & detent grid, drag run inflation, EoT/Lunar cross-view sync, refraction badge hardcoding, and 1 extension docstring."
+    },
+    {
+      "round": 11,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "FocalPlaneZ ClosedRange inversion crash at <-145 or >2245mm; unreachable FAULT VERIFIED & REPAIRED confirmation card in OpticalFaultAutopsySheetView; applyLessonSeed omitting activeMutationTask.cancel(); OpticalEyepieceFOVSimulatorView Toggle <44pt.",
+      "action_taken": "Handing back to plan mode for 4-item Optics R12 fix.",
+      "critic_summary": "4/4 blind wins (a2853ae6). Ray-tracing visuals & caches clean; blocked solely on 4 concrete bugs (ClosedRange focalZ bounds, fault confirmation visibility, activeMutationTask cancel, Toggle 44pt height)."
+    },
+    {
+      "round": 11,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        }
+      ],
+      "wins": 0,
+      "total": 4,
+      "verdict": "FAIL (0/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "Stacked cards & bezel-on-bezel DIAGNOSTIC PROSE push Teach-Back Editor & primary Run Diagnostic CTA below the fold on both iPhone & iPad; misleading Circular/Mastered ring & -19pts red bars; remaining .disabled washout; Dynamic Type ClarityRingGauge; Facade/CommandHistoryStack persistence races; CommandHistoryStack extension docs.",
+      "action_taken": "Handing back to plan mode to bring Teach-Back Editor above fold, un-nest bezels, fix persistence atomicity & docstrings.",
+      "critic_summary": "0/4 blind wins (f73b0f97). Critic flagged below-fold editor/CTA on iPhone & iPad, double-bezel nesting, -19pts red bars / Circular label, remaining .disabled dimming, facade cache-before-write & reentrancy, and extension docs."
+    },
+    {
+      "round": 12,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "WIN (4/4 Blind) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "Focal Plane Z dynamic range feedback loop; disabled opacity washout on undoRedo/bypassed element/Sellmeier pills + eyepiece reticle Light WCAG fail; Make Curved missing surfaceKind update; OpticsBenchFacade reentrancy + ViewModel faultResolutionResult/cancel/sheet sync; SellmeierDispersionCatalog extension docs; non-finite vertexZ guard & meridional OPD zig-zag.",
+      "action_taken": "Executing Step 1 OpticsLab R13 surgical fixes.",
+      "critic_summary": "4/4 blind wins (e102d646). Visuals swept 4/4; blocked on 6 concrete code/contrast defects."
+    },
+    {
+      "round": 12,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 3,
+      "total": 4,
+      "verdict": "WIN (3/4 Blind: Lost iPad Dark) — FAIL AUDIT",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "3 unthrottled exploration sliders; DeltaVThrottleSlider/OrbitalDialControl 0.0-anchor/detent/boundary clamp + disabled washout; Eclipse eyepiece previewScale & ray-cone clamps; Analemma time-of-day tilt/EoT badge/declination/breakdown toggles; refraction parity in retrograde ephemeris & vacuum diagram; CEL-FAULT-10 post-repair alignment & raw Slider; SkyDome iPad Dark Milky Way depth.",
+      "action_taken": "Executing Step 2 CelestialLab + SkyDome Milky Way & shared slider/dial R13 fixes.",
+      "critic_summary": "3/4 blind wins (f3623d4a, lost ipad_dark to bar). Blocked on 7 physics/slider/refraction/visual-depth defects."
+    },
+    {
+      "round": 12,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "bar",
+          "won": false
+        }
+      ],
+      "wins": 0,
+      "total": 4,
+      "verdict": "FAIL (0/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "iPhone Stage 4 verdict truncated & Editor+CTA below dock + 7.66 km/\\ns break; iPad subscores truncated (...), clipped chips/bridges/+ for exa, duplicate Re-Evaluate pills, raw v_c subscripts, bottom DisclosureGroup clipped; actor reentrancy/atomicity & undo/isBusy race; ApsisColorTokens 0.70 emerald + ClarityRingGauge Dynamic Type; DIP/single-source cleanup; themePill 36pt & extension/machine CN docs.",
+      "action_taken": "Executing Step 3 FeynmanStudio unified Dossier+Editor R13 redesign & Core/DS fixes.",
+      "critic_summary": "0/4 blind wins (53102ef3). Blocked on 8 concrete layout, truncation, concurrency, threshold, DIP & docstring defects."
+    },
+    {
+      "round": 13,
+      "piece": "optics",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "PASS (4/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "0 blocking defects; minor polish notes (compact ruler/sheet edge margin, dashed disabled undo/redo stroke, All Bands blue ray overdraw, polychromatic Strehl secondary-spectrum & EFL 592 vs 595 text, post-await cancel guard, 3 private/1 public docstring tags).",
+      "action_taken": "Graduated OpticsLab in Round 13 (4/4 wins, 0 blocking defects).",
+      "critic_summary": "4/4 blind wins (f6ca7b8d). OpticsLab graduated with 0 blocking defects; 6 polish notes logged."
+    },
+    {
+      "round": 13,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL (4/4 Blind, 2 Blocking Code Defects)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "1) DeltaVThrottleSlider clamps step = max(step, 0.01) & uses hardcoded 0.001/0.0001 detent tolerance, breaking CEL-FAULT-05 step 0.0001 precision [1.00205..1.00342]; 2) Analemma non-noon mode uses ad-hoc 2D tilt rotation + unrotated crossRing instead of true horizon/local-mean-hour coordinates.",
+      "action_taken": "Pending Round 14 plan: fix DeltaVThrottleSlider sub-0.01 precision, true Analemma local-hour spherical projection + crossRing alignment, soft feathered Milky Way glow, Messier rim-clearance guard, and tidal Sun/Moon ring spacing.",
+      "critic_summary": "4/4 blind wins visually (f6239990), including iPad Dark Sky Dome sweep! Failed VERDICT solely on 2 blocking code/math defects + 6 polish items."
+    },
+    {
+      "round": 13,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "bar",
+          "won": false
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 1,
+      "total": 4,
+      "verdict": "FAIL (1/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "iPhone: horizontal chip rail clips 'basically' -> 'basical' & 2-line collapsed editor + blocker banner sliced by bottom dock; iPad Dark: nested-border density, stranded '-' stepper dashes, 3-line editor cap & bottom probe card slice; Code: DependencyContainer downcasts, silent catch in advanceStage, RecallFacade ignoring cached curriculumLessons when lessons=[].",
+      "action_taken": "Pending Round 14 plan: fix chip clipping + spacious iPhone layout, simplify nested cards & stepper bridge track on iPad, add setEnabled to sensory protocols, resolve advanceStage widget sync reporting & RecallFacade default lessons fallback.",
+      "critic_summary": "1/4 blind wins (9ae1c73f). Won iPad Light; lost iPhone Dark/Light & iPad Dark with 5 concrete blocking defects + 8 polish notes."
+    },
+    {
+      "round": 14,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL (4/4 Blind, 6 Blocking Code Defects)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "1) EclipseAndTidesLabView.drawDifferentialTidalRing divides already-normalized differentialAccelerationVector by SI peakDifferentialAccelerationMetersPerSec2 (~1.6e-6), blowing vectors ~3e7 pt off-screen; 2) 310pt tidal diagram overlaps SOL 90deg pill on Sun disk & SUB-LUNAR/ANTIPODAL headers and leaves only 15.1pt Spring-tide Moon-Sun gap (<24pt); 3) DeltaVThrottleSlider lacks ClosedRange/finite/NaN guards in init & commit/commitExact; 4) SeasonsAndInsolationEngine/SeasonsAndAnalemmaLabView misclassify high-eccentricity oval loops as figure-8 and misplace crossRing via EoT==0 / hardcoded midX; 5) SkyDomeCanvasView Messier/star rim guard mismatch leaves orphan labels in outer rim; 6) SkyDomeCanvasView clamps labels to zoomed apertureBounds instead of viewport bounds, clipping zoomed edge labels.",
+      "action_taken": "Queued R15 remediation: fix differentialTidalRing vector scaling, tidal Sun/Moon spacing & SOL 90deg pill clearance, DeltaVThrottleSlider finite/NaN/ClosedRange guards, Analemma 2D self-intersection & crossRing alignment, SkyDome circular rim guard parity & pinch-zoom viewport label clamping, plus visual polish (top utility row & bottom sheet continuity).",
+      "critic_summary": "4/4 blind wins visually (dd81f0f6, 67f9ccb9, f871aa66, df8aa8b8); visual critics flagged iPhone top utility row spacing, 6 o'clock dome tick clearance, zoomed/outer stars crossing card border, and #FFFFFF strip under iPad Light collapsed sheet. Code auditor (7beec0d3) returned VERDICT: FAIL with 6 blocking defects + 5 polish items."
+    },
+    {
+      "round": 14,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL (4/4 Blind, 6 Blocking Code Defects)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "1) InlineHighlightedProseView tinted highlights/chips fail WCAG AA (>=4.5:1) in Ivory (#ECE5D6: 4.05-4.44:1) and Midnight surfaceOverlay (4.36:1); 2) ModelExemplarWordDiffView.inlineDiffSurface inserted tokens fail WCAG AA in Ivory (4.38:1); 3) ApsisColorTokens.auditReadableContrast skips compositedOver semi-transparent surfaces and coral/violet onAccentInk checks; 4) ObservatoryRecallFacade syncRecallDeck/submitReview actor-reentrancy lost-update race & loadRecallDashboard skipping syncRecallDeck when lessons=[]; 5) FeynmanCoachingFacade.advanceStage commits state/repository/event before throwing loadSettings/syncWidgetSnapshot, causing split-state & stateTransitionDenied; 6) SubscoreInlineColumnView lineLimit(1) without minimumScaleFactor truncates at Accessibility Dynamic Type.",
+      "action_taken": "Queued R15 remediation: deepen readable/surface contrast + compositedOver audit coverage, serialize ObservatoryRecallFacade mutations & seed default catalog, make FeynmanCoachingFacade.advanceStage post-commit side-effects non-corrupting/atomic, add SubscoreInlineColumnView Dynamic Type scaling, and address visual polish (iPad 5-line editor overflow cue, iPhone prose leading & subscore sublabel width).",
+      "critic_summary": "4/4 blind wins visually (e9df74b5, 1cf04b50, c62c5564, e2316ae0 — up from 1/4 in R13); visual critics flagged iPhone prose underline/descender tightness, iPhone -19 pts bare / -18 pts echo sublabel width, and iPad 5-line editor clipping final clause without scroll cue. Code auditor (00958678) returned VERDICT: FAIL with 6 blocking defects + 6 polish items."
+    },
+    {
+      "round": 15,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "FAIL (4/4 Blind, 1 Blocking Code Defect)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "AdaptiveWorkbenchChrome.swift:286-292 applies .frame(height: 44.0) before .ignoresSafeArea(edges: .bottom) inside compactInspectorDrawer, leaving the regular-width iPad bottom safe-area strip uncovered (visible #FFFFFF/black strip below collapsed sheet in ipad_light & ipad_dark).",
+      "action_taken": "Verified R14 defects 1-4 & 6 fixed (including R15 analemma range-bound & analytical symmetric crossing fixes) with 40/40 dual-simulator pass and 4/4 blind visual wins; queued R16 1-file fix in AdaptiveWorkbenchChrome.swift:286-292 (.ignoresSafeArea before .frame(height: 28.0)).",
+      "critic_summary": "4/4 blind wins visually (fec83911, 08329a48, 194a0b5f, 4fd78284); iPad critics flagged the bottom safe-area strip under the collapsed sheet, faint dashed Undo/Redo vs solid buttons, Vega/M57/Sun/Saturn label crowding, and missing N perimeter badge. Code auditor (58515fe0) verified R14 items 1-4 & 6 FIXED and returned VERDICT: FAIL for AdaptiveWorkbenchChrome.swift:286-292."
+    },
+    {
+      "round": 15,
+      "piece": "feynman",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "PASS (4/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "0 blocking code defects; non-blocking polish only (iPhone compact dock overlap over Revise/Re-Evaluate in default collapsed state, iPad redundant prose between Diagnostic Prose and Teach-Back Editor, minor Dictionary uniqueKeysWithValues hardening in ObservatorySnapshotAssembler).",
+      "action_taken": "Graduated Feynman Studio in Round 15 (4/4 blind wins, 0 blocking defects, 40/40 dual-simulator tests, audit_codebase.py PASS). Remaining solo target for R16: Celestial Lab.",
+      "critic_summary": "4/4 blind wins visually (f6d8f52a, 6274aa22, d760bf74, 50b69f93); code auditor (639db0eb) verified all 6 R14 blocking defects FIXED (WCAG >= 4.5:1 across Ivory/Midnight & compositedOver audit, ObservatoryRecallFacade FIFO serialization & seeding, FeynmanCoachingFacade non-split commit + postCommitSyncWarning, SubscoreInlineColumnView Dynamic Type scaling, TEACH-BACK EDITOR 6-line visibility, SensoryEngines docs & guard) and returned VERDICT: PASS (BLOCKING_DEFECTS: NONE)."
+    },
+    {
+      "round": 16,
+      "piece": "celestial",
+      "blind_picks": [
+        {
+          "variant": "iphone_dark",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "iphone_light",
+          "pick": "A",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_dark",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        },
+        {
+          "variant": "ipad_light",
+          "pick": "B",
+          "winner": "ours",
+          "won": true
+        }
+      ],
+      "wins": 4,
+      "total": 4,
+      "verdict": "PASS (4/4 Blind)",
+      "comparison": "4 Pairs (iphone/ipad x dark/light)",
+      "biggest_gap": "0 blocking code defects; non-blocking polish only (AdaptiveWorkbenchChrome 1pt bottom hairline & shadow transition over safe-area fill, 2pt spandrel corner sliver, minor sky-dome/toolbar polish notes).",
+      "action_taken": "Graduated Celestial Lab in Round 16 (fixed AdaptiveWorkbenchChrome.swift:286-292 bottom safe-area modifier order, verified 0 #FFFFFF/#000002 bottom-strip pixels on iPad R16 captures, 40/40 dual-simulator PASS, audit_codebase.py PASS, 4/4 blind wins, VERDICT: PASS). All 6/6 Apsis pieces graduated.",
+      "critic_summary": "4/4 blind wins visually (7dbccac5, b6a0f9ef, 02c0e159, 0b3f05d8); code auditor (e1228cb0) verified AdaptiveWorkbenchChrome.swift:286-292 FIXED with pixel sampling across x=440..1639, y=2320..2359 confirming seamless surfacePrimary coverage (#E7E0D1-#EBE4D5 light / #0B111F-#0D1424 dark) and returned VERDICT: PASS (BLOCKING_DEFECTS: NONE)."
+    }
+  ],
+  "captures": [
+    {
+      "label": "Atlas · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/atlas_iphone_dark.png"
+    },
+    {
+      "label": "Atlas · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/atlas_iphone_light.png"
+    },
+    {
+      "label": "Atlas · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/atlas_ipad_dark.png"
+    },
+    {
+      "label": "Atlas · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/atlas_ipad_light.png"
+    },
+    {
+      "label": "Orbital · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/orbital_iphone_dark.png"
+    },
+    {
+      "label": "Orbital · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/orbital_iphone_light.png"
+    },
+    {
+      "label": "Orbital · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/orbital_ipad_dark.png"
+    },
+    {
+      "label": "Orbital · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/orbital_ipad_light.png"
+    },
+    {
+      "label": "Celestial · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/feynman_ipad_light.png"
+    },
+    {
+      "label": "Recall · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/recall_iphone_dark.png"
+    },
+    {
+      "label": "Recall · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/recall_iphone_light.png"
+    },
+    {
+      "label": "Recall · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/recall_ipad_dark.png"
+    },
+    {
+      "label": "Recall · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r1/recall_ipad_light.png"
+    },
+    {
+      "label": "Atlas R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/atlas_iphone_dark.png"
+    },
+    {
+      "label": "Atlas R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/atlas_iphone_light.png"
+    },
+    {
+      "label": "Atlas R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/atlas_ipad_dark.png"
+    },
+    {
+      "label": "Atlas R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/atlas_ipad_light.png"
+    },
+    {
+      "label": "Orbital R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/orbital_iphone_dark.png"
+    },
+    {
+      "label": "Orbital R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/orbital_iphone_light.png"
+    },
+    {
+      "label": "Orbital R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/orbital_ipad_dark.png"
+    },
+    {
+      "label": "Orbital R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/orbital_ipad_light.png"
+    },
+    {
+      "label": "Celestial R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/feynman_ipad_light.png"
+    },
+    {
+      "label": "Recall R2 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/recall_iphone_dark.png"
+    },
+    {
+      "label": "Recall R2 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/recall_iphone_light.png"
+    },
+    {
+      "label": "Recall R2 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/recall_ipad_dark.png"
+    },
+    {
+      "label": "Recall R2 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r2/recall_ipad_light.png"
+    },
+    {
+      "label": "Atlas R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/atlas_iphone_dark.png"
+    },
+    {
+      "label": "Atlas R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/atlas_iphone_light.png"
+    },
+    {
+      "label": "Atlas R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/atlas_ipad_dark.png"
+    },
+    {
+      "label": "Atlas R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/atlas_ipad_light.png"
+    },
+    {
+      "label": "Orbital R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/orbital_iphone_dark.png"
+    },
+    {
+      "label": "Orbital R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/orbital_iphone_light.png"
+    },
+    {
+      "label": "Orbital R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/orbital_ipad_dark.png"
+    },
+    {
+      "label": "Orbital R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/orbital_ipad_light.png"
+    },
+    {
+      "label": "Celestial R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/feynman_ipad_light.png"
+    },
+    {
+      "label": "Recall R3 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/recall_iphone_dark.png"
+    },
+    {
+      "label": "Recall R3 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/recall_iphone_light.png"
+    },
+    {
+      "label": "Recall R3 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/recall_ipad_dark.png"
+    },
+    {
+      "label": "Recall R3 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r3/recall_ipad_light.png"
+    },
+    {
+      "label": "Atlas R4 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/atlas_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R4 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R4 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R4 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R4 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R4 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R4 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R4 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R4 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R4 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R4 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R4 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R4 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/feynman_ipad_light.png"
+    },
+    {
+      "label": "Recall R4 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/recall_iphone_dark.png"
+    },
+    {
+      "label": "Recall R4 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/recall_iphone_light.png"
+    },
+    {
+      "label": "Recall R4 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/recall_ipad_dark.png"
+    },
+    {
+      "label": "Recall R4 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r4/recall_ipad_light.png"
+    },
+    {
+      "label": "Celestial R5 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R5 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R5 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R5 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R5 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R5 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R5 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R5 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R5 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R5 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R5 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R5 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r5/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R6 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R6 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R6 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R6 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R6 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R6 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R6 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R6 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R6 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R6 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R6 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R6 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r6/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R7 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R7 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R7 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R7 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R7 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R7 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R7 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R7 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R7 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R7 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R7 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R7 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r7/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R8 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R8 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R8 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R8 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R8 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R8 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R8 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R8 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R8 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R8 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R8 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R8 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r8/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R9 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R9 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R9 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R9 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R9 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R9 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R9 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R9 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R9 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R9 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R9 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R9 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r9/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R10 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R10 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R10 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R10 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R10 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R10 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R10 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R10 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R10 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R10 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R10 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R10 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r10/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R11 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R11 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R11 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R11 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R11 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R11 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R11 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R11 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R11 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R11 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R11 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R11 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r11/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R12 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R12 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R12 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R12 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R12 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R12 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R12 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R12 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R12 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R12 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R12 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R12 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r12/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R13 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R13 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R13 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R13 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/celestial_ipad_light.png"
+    },
+    {
+      "label": "Optics R13 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/optics_iphone_dark.png"
+    },
+    {
+      "label": "Optics R13 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/optics_iphone_light.png"
+    },
+    {
+      "label": "Optics R13 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/optics_ipad_dark.png"
+    },
+    {
+      "label": "Optics R13 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/optics_ipad_light.png"
+    },
+    {
+      "label": "Feynman R13 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R13 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R13 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R13 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r13/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R14 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R14 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R14 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R14 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/celestial_ipad_light.png"
+    },
+    {
+      "label": "Feynman R14 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R14 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R14 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R14 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r14/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R15 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R15 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R15 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R15 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/celestial_ipad_light.png"
+    },
+    {
+      "label": "Feynman R15 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/feynman_iphone_dark.png"
+    },
+    {
+      "label": "Feynman R15 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/feynman_iphone_light.png"
+    },
+    {
+      "label": "Feynman R15 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/feynman_ipad_dark.png"
+    },
+    {
+      "label": "Feynman R15 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r15/feynman_ipad_light.png"
+    },
+    {
+      "label": "Celestial R16 · iphone · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r16/celestial_iphone_dark.png"
+    },
+    {
+      "label": "Celestial R16 · iphone · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r16/celestial_iphone_light.png"
+    },
+    {
+      "label": "Celestial R16 · ipad · dark",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r16/celestial_ipad_dark.png"
+    },
+    {
+      "label": "Celestial R16 · ipad · light",
+      "path": "/Users/xia/mobile_project/apsis/.gauntlet/captures/r16/celestial_ipad_light.png"
+    }
+  ]
+}

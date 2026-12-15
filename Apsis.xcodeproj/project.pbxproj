@@ -1,0 +1,1483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06359D895C4E9D4B5F831914 /* ObservatoryAtlasRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7902351C1FBC50339AB61AA1 /* ObservatoryAtlasRootView.swift */; };
+		066A2FDCB6D8EDE5C6E0758C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AE1F4CAD85D4F74E57595C13 /* PrivacyInfo.xcprivacy */; };
+		0757A9382A1B1A17F28FB85A /* ClockAndError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E275B3A3353AB95F122CC7C /* ClockAndError.swift */; };
+		07A7B1AFE1FD81F55BD196B1 /* AtomicFileObservatoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E33FAB9C4F973E667CD4DDF /* AtomicFileObservatoryRepository.swift */; };
+		0CB5FDC7CB1088C8EB8D459A /* RecallForgettingCurveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE33424B729F2E473D22D9B8 /* RecallForgettingCurveView.swift */; };
+		0D2C9B486BD5F92FEB816743 /* OrbitalWorkbenchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70B0D0932A9F67394B66862E /* OrbitalWorkbenchRootView.swift */; };
+		0E5DE88E718FD343DB4FD3F7 /* OrbitalCanvasRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1001AFA3B66FE306F9CE83D0 /* OrbitalCanvasRenderer.swift */; };
+		106C92B304EC3327A62DB9B1 /* AstrodynamicsTransferLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CD0E10A3C6011C28A2EE65B /* AstrodynamicsTransferLabView.swift */; };
+		11C2B7C97A38E142BAFAAE83 /* ObservatoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCBF217796C5B410230212A /* ObservatoryProtocols.swift */; };
+		15E1A70E7DC19160AF6437E7 /* OpticsBenchCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 145155A2BE721DD9EE75BD9F /* OpticsBenchCanvasView.swift */; };
+		17B2BCA1D35EE7DA1CC6F318 /* CelestialGeometryFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E28CFF63C1028E870B37DE /* CelestialGeometryFacade.swift */; };
+		17E976B235C7198753712AC4 /* OrbitalCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F256B3A9DF7ACD3FF8A9421 /* OrbitalCanvasView.swift */; };
+		19334A5DDC3A68C345FEF36C /* TelemetryReadoutBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F64FCC3085AD1271B226CB /* TelemetryReadoutBadge.swift */; };
+		1DC8C277A51C2F9810EF0722 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 54E70EC7E0C3440C3587164A /* PrivacyInfo.xcprivacy */; };
+		1E51764B7C9BC924917189EE /* FSRSSchedulerAndCalibrationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF9B77613A8C71CA5998C217 /* FSRSSchedulerAndCalibrationEngine.swift */; };
+		20BBBDBA6B10B93A4326DA02 /* CelestialGeometryEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED804AC2862A9E77A4A73269 /* CelestialGeometryEngineTests.swift */; };
+		21CBF40CB1A3FA03441C5DF5 /* SellmeierDispersionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8225649360CA472E397F1BB2 /* SellmeierDispersionCatalog.swift */; };
+		2421914A6A6072EB143C5FBA /* WidgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44D322289E4447BF3FC16B9 /* WidgetModels.swift */; };
+		2424959BFA60549FCB2CDD64 /* IntuitionBetAndSimulationStageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F17B01280594BEB766E0484 /* IntuitionBetAndSimulationStageViews.swift */; };
+		267591C6849F300792646A32 /* RocketStagingAndEnergyDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFADE8595C9C160BE94123E5 /* RocketStagingAndEnergyDrawerView.swift */; };
+		26C8D435654BB9F9025A0B7D /* ApsisObservatoryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AEF20FAD08DFD4C0EA7297 /* ApsisObservatoryUITests.swift */; };
+		28A09A4C08EBF925BC627157 /* OpticsEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658DB32E9A5C5A30C01C6609 /* OpticsEngineTests.swift */; };
+		28D0AB8F1894BB09B9EACD66 /* KeplerSolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B9DAFAA66645A9060F5D7FC /* KeplerSolver.swift */; };
+		2951561198E7A54A081DA063 /* Module6TelescopesOpticsCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9E5F371855B198BE0FEECAD /* Module6TelescopesOpticsCurriculum.swift */; };
+		2F1ADF62810C4F10CC5FF482 /* Module1KeplerianOrbitsCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC56CB2E4C3B8DDD9AB7552F /* Module1KeplerianOrbitsCurriculum.swift */; };
+		30E4F072742423B36C882667 /* ClarityRingGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9313C3B2F451435CDEACC37 /* ClarityRingGauge.swift */; };
+		3301F560B953864180FF7F84 /* AstrodynamicsManeuverPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197D98E1BC0EEA188F4C00EC /* AstrodynamicsManeuverPlanner.swift */; };
+		353F109E27A7FCDA665B4D63 /* FeynmanInspectorPanelViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7DF1329B2B108A4D523F1C /* FeynmanInspectorPanelViews.swift */; };
+		3787F408DCF49C7587EAA7FA /* AudienceRubricStrategies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C12402379C7302E850DDDEB /* AudienceRubricStrategies.swift */; };
+		3976AE14C6C30DAD9A92ED11 /* DailyCosmicIntuitionHeroCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38F863058636ED9CBAE706DE /* DailyCosmicIntuitionHeroCard.swift */; };
+		3A500584B7E05DF5A97CAA1E /* MasteryConstellationCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B467482E60AE65354C4F809 /* MasteryConstellationCanvasView.swift */; };
+		3AF950C8C91F059D38D816C3 /* OpticsLabModelsAndFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E478C1B6CE5C9695BB05D0 /* OpticsLabModelsAndFormatters.swift */; };
+		3C87224B16372EA73D2F56D6 /* ApsisRootShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265135629269B02B66C2C98D /* ApsisRootShellView.swift */; };
+		3FC5C121C9392F636E8DC086 /* CelestialDomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8965EBCCA9ABCD847CDE446C /* CelestialDomainModels.swift */; };
+		40C12105F62454CBEB8ACC65 /* CelestialCoordinateAndProjectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7057D32485E625145F2EDC16 /* CelestialCoordinateAndProjectionEngine.swift */; };
+		42F2F58DD201EBE705C73A31 /* RetrogradeAndFaultLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A4C0D081B2A468347BC35C1 /* RetrogradeAndFaultLabView.swift */; };
+		43178E2148DB63CDA6AA0E7E /* FeynmanClarityDiagnosticEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 540E09D03DBE1AC9D49D2854 /* FeynmanClarityDiagnosticEngine.swift */; };
+		44204F318B253E4C849082AA /* CelestialCanvasDrawingUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4D056AF752D891DBCB3D68 /* CelestialCanvasDrawingUtilities.swift */; };
+		44405B49C72038B1988D9B33 /* EmptyObservatoryStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745B3A8D2FCB612F10ABEDE4 /* EmptyObservatoryStateView.swift */; };
+		45597E6B0A61C71FD691BC44 /* ObservatoryAlmanacAndHighlightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50F8C066C641754D8E67375 /* ObservatoryAlmanacAndHighlightsView.swift */; };
+		4929BA764B7D523F44C5E25F /* DailyIntuitionWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 243D856E59B917C4800B303B /* DailyIntuitionWidget.swift */; };
+		4976E09149922B272CF469A1 /* RecallAnalyticsRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C29993BEC162075D5550FD /* RecallAnalyticsRootView.swift */; };
+		4AD7F685D9A9047FDDFA9598 /* ObservatoryMidnightThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBFF97DBEE22CCC54E3070DE /* ObservatoryMidnightThemeFactory.swift */; };
+		4B40A66E95FE2592AC727FD7 /* ApsisDependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190C6AE9CB022DD979DDBAD3 /* ApsisDependencyContainer.swift */; };
+		4E951F663D59E0F2443F02D1 /* FeynmanStudioRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B8F50D9658111F0BDE6225 /* FeynmanStudioRootView.swift */; };
+		55A3DF98A3642E8B9D1DB56B /* CelestialLabStateModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF80603535DD26B516A29D04 /* CelestialLabStateModels.swift */; };
+		55B526EAF39E3B9FC87774DB /* ApsisThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7DD9368C2387AB41A51362 /* ApsisThemeFactory.swift */; };
+		574938A97C1CC677F146BA20 /* CalibrationReliabilityCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292DC1A57869C79F107F4092 /* CalibrationReliabilityCanvasView.swift */; };
+		574C2990DECCAFE17243475D /* RecallCardSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CAA3C159A55A118E80A74B8 /* RecallCardSessionView.swift */; };
+		58F1AEE8B9A0D7A4A6ACB41E /* ObservatoryAtlasViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5EACE425C7CB07BAFDEFFA /* ObservatoryAtlasViewModel.swift */; };
+		59335527DB14326621B4782A /* ApsisLaunchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3719C7B3F24CAE4477F1E8EE /* ApsisLaunchUITests.swift */; };
+		5A5789D01D4968765A1CEA8D /* OrbitalMasteryWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 192071CB1EDB09EE854A4413 /* OrbitalMasteryWidget.swift */; };
+		5C85452240E68CA8106E2168 /* ApsisGlowDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32B6DAB5DA24A0D81993617C /* ApsisGlowDecorator.swift */; };
+		5CC7F11F096A538ABFBF93A0 /* SensoryEngines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0886FC5FE97E8D6BD347F5E6 /* SensoryEngines.swift */; };
+		5CD3E2734B28E3B7619460CC /* SplitMix64Generator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28E6D43B57B75FC8A3F6739F /* SplitMix64Generator.swift */; };
+		5E05375C07EBE5D2498251FC /* FeynmanCoachingFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1377C713080B673B90D2F36C /* FeynmanCoachingFacade.swift */; };
+		5ED14C3C54245098815D2201 /* SkyDomeCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9354049001FDF1A9BA5F5D /* SkyDomeCanvasView.swift */; };
+		610D3EE15056685EE87AA943 /* AtlasCurriculumTracksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237EBCB49A087C04BCEF9B61 /* AtlasCurriculumTracksView.swift */; };
+		65ABDB068A9BD1A891FA4678 /* TeachBackStudioViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 742A093E528456A356FB175E /* TeachBackStudioViews.swift */; };
+		68B64FC3880FB61374B0FF34 /* ParaxialABCDAndAberrationAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790F0B3DAE9AAC62B9C086E6 /* ParaxialABCDAndAberrationAnalyzer.swift */; };
+		6A264CD14A928DBC6FBED6B2 /* RecallAndSettingsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F627CFE691CCA609D344C403 /* RecallAndSettingsModels.swift */; };
+		6A8B0529315FE628701717DB /* OpticsLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F69E5D71447A4D9BF82D59 /* OpticsLabViewModel.swift */; };
+		6B41198A53BB495B40E15A45 /* RecallAnalyticsPresentationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9843A5ED26677C14E6373B75 /* RecallAnalyticsPresentationModels.swift */; };
+		6BE1D08F1A1952688C3ACBE5 /* RecallAnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B5125C3605AB0F07D66102 /* RecallAnalyticsViewModel.swift */; };
+		700B067B0D548260CEF9E507 /* DeltaVThrottleSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84BA58AE6A27C1B7286654E8 /* DeltaVThrottleSlider.swift */; };
+		75CB97ABF3412D3AAA8B1E2D /* ApsisAppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0926186512736F7398E67472 /* ApsisAppCoordinator.swift */; };
+		762080B1C5A1AD0CFF6BBD48 /* InlineHighlightedProseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41AB4F66AB5C0DDADBD871D /* InlineHighlightedProseView.swift */; };
+		79AE8100144BFEA3785F4BF2 /* ApsisWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A98C529B9DD6ED1E9B3823 /* ApsisWidgetBundle.swift */; };
+		79CB28EA8ACC0BB30F7C2854 /* Module2SpaceflightManeuversCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCF6A6295A7C7424C9771B76 /* Module2SpaceflightManeuversCurriculum.swift */; };
+		7B0431545573B0ADA628F0B4 /* FaultAutopsyStageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B059EC9749CD68910D9FD141 /* FaultAutopsyStageView.swift */; };
+		7E7FC1C4C251AD3EA35BCE4B /* FeynmanMasteryStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B073F20D10A9A36BFA750D /* FeynmanMasteryStateMachine.swift */; };
+		7EB183A580B69E7F6C90C482 /* Module4MoonTidesEclipsesCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354F2B8FE2FE23A977061022 /* Module4MoonTidesEclipsesCurriculum.swift */; };
+		7EE9F1B2FA3A1FEAB5B758C7 /* ObservatorySettingsFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C72C206C20AE22BEEFE1074 /* ObservatorySettingsFacade.swift */; };
+		83CA60D733C3B7B73038F2E2 /* AdaptiveWorkbenchChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9939BCBE8A341C3F256D5A9A /* AdaptiveWorkbenchChrome.swift */; };
+		840BD7A3A4E3678F4999A81B /* ApsisLayoutMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8973C9AB5BFBD7AAB483ACDF /* ApsisLayoutMetrics.swift */; };
+		885C073CF6B52450117B65CF /* OpticalPrescriptionInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA137C1681A5795CF5EBDBDE /* OpticalPrescriptionInspectorView.swift */; };
+		88788511ACC8092A69EF1A80 /* ApsisCommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1580979A2EBBF30527089FA3 /* ApsisCommandPaletteView.swift */; };
+		88B8C22912BAE10407CB669E /* ApsisAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDDD1CA39D40BCECA9167CBD /* ApsisAppIntents.swift */; };
+		898BE8A61821B2939E3A6C49 /* SeasonsAndInsolationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE37D103A6877B44ED6535A /* SeasonsAndInsolationEngine.swift */; };
+		8BA2A663A388DA64C9FB0217 /* OpticsLabRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FFFCF90D1EAAAFCC3D1DDCD /* OpticsLabRootView.swift */; };
+		8C57278494CAE69F1D14ACAE /* ReticleScaleDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DE2BFA3AFDC3D7F92EA119F /* ReticleScaleDecorator.swift */; };
+		8D5AA4AA6E0B813152D9A077 /* AtlasSearchAndSpecimensView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90D60C7E6C6C7819F48F6C2 /* AtlasSearchAndSpecimensView.swift */; };
+		8DD6891AC2CC377A6821287F /* OfflineMorphologyAndTokenizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C7EB7D476F7B5B17BB6FB2 /* OfflineMorphologyAndTokenizer.swift */; };
+		8FECF50262CCA533512696C3 /* CelestialLabInspectorPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3BFD10885B5D05742A8F0E /* CelestialLabInspectorPanels.swift */; };
+		904A1CE8B08C203C217255C4 /* FeynmanStudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD6B1FC57C76EF374132D84 /* FeynmanStudioViewModel.swift */; };
+		9062AD0F0A687B55F76D975B /* Module3SeasonsGeometryCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39BD7569B1F5E09E6BB5090 /* Module3SeasonsGeometryCurriculum.swift */; };
+		964AF6C9507B500716712CC7 /* EphemerisIvoryThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA381C554BB8D9A210CA388 /* EphemerisIvoryThemeFactory.swift */; };
+		967E2C648CFD5EC5D282334D /* OpticsDomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7C18678DF30756C992C8EF /* OpticsDomainModels.swift */; };
+		987A0ED89CDD6BAB9701F31F /* ManeuverBurnConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFAC3A3EA987DE1E5089395 /* ManeuverBurnConsoleView.swift */; };
+		989CA963E7086816F5247461 /* ApsisWidgetTimelineSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE21677260EAEF376360C56 /* ApsisWidgetTimelineSupport.swift */; };
+		9BF08C739148C575F7B7F7BB /* TsiolkovskyAndEnergyAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D65FD6C48F126EB2F9B6E295 /* TsiolkovskyAndEnergyAnalyzer.swift */; };
+		A11303FBA84AEAB930E0436D /* OrbitalIntegrators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09C87177066676BF30386919 /* OrbitalIntegrators.swift */; };
+		A1227AECFD4CCD06C20E6C26 /* FeynmanAndCurriculumTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8F31C9FD35A25DE73D85F7 /* FeynmanAndCurriculumTests.swift */; };
+		A2663AD2980F879D964F1E8C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89E8D4DD7CC4E7AEC94DEF2F /* Assets.xcassets */; };
+		A390FA831E2DAA82E2CD6C16 /* OpticalMtfAndSpotHistogramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A7E557ACD02111E0866941 /* OpticalMtfAndSpotHistogramView.swift */; };
+		A5C067AAF77971AAB0B523DF /* CommandHistoryStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38E9D98A16C35B821DEFE136 /* CommandHistoryStack.swift */; };
+		A69AF6C7D496D86CE41F45C3 /* OpticalGlassCatalogAndAbbeMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C59F859903E36C3C199837FE /* OpticalGlassCatalogAndAbbeMapView.swift */; };
+		A70734909355DE76BBE0F6E5 /* OrbitalDialControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B94B30F1E3E54D5C700A80 /* OrbitalDialControl.swift */; };
+		A756E34243B676094A660E90 /* SkyDomeInspectionAndCatalogViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 116CF667A15DAD6A3D52B48D /* SkyDomeInspectionAndCatalogViews.swift */; };
+		A76EC0FC095FF33DF46BE207 /* ExpandedStarAndPlanetaryCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4760CC375CACC1F7A5110E7F /* ExpandedStarAndPlanetaryCatalog.swift */; };
+		A7F4B617CC227A6D801D4ACB /* ObservatoryCanvasDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A46D2DB80585B0F3456141 /* ObservatoryCanvasDecorator.swift */; };
+		A7F74B0E93D224A1F2FEACF1 /* OpticalInstrumentPresets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663DE16FAEEE28D7F5E4E0FD /* OpticalInstrumentPresets.swift */; };
+		A8A79CD077D60584FBAC0CC8 /* OrbitalWorkbenchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E88F97F0EBC0991265EC22 /* OrbitalWorkbenchViewModel.swift */; };
+		AA4DA745B890ABF8B22EB2DD /* LunarEclipseAndTidesEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC446DC19E88AA1A49C644F /* LunarEclipseAndTidesEngine.swift */; };
+		AA6939C2432F43E843AF4B32 /* AppGroupWidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD563D92C6CF3E4AE6C39D5 /* AppGroupWidgetBridge.swift */; };
+		ABAD1FFBF9A659B2489899CA /* OpticalWavefrontAndRayFanPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80354F5F544151574DBFD1F4 /* OpticalWavefrontAndRayFanPanelView.swift */; };
+		AC083451C086391D6BCDA844 /* OrbitalSimulationFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = B845AA10ED64A8A7F2909EE3 /* OrbitalSimulationFacade.swift */; };
+		AD3219D70EB5AE260743007E /* OrbitalDomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90437ED4E6A4523A0B15906C /* OrbitalDomainModels.swift */; };
+		ADC7A3E3FDCCCDEC88C750EB /* PrecisionSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F8B9BDDE340B39C94BB27B /* PrecisionSegmentedControl.swift */; };
+		AE180B8C4D345FA615F8A90A /* AtlasSearchAndRoadmapModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD8FA38BBB70950677C0CD77 /* AtlasSearchAndRoadmapModels.swift */; };
+		B1B0123C4E3EE98F9343CA9C /* Module5ApparentSkyCurriculum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37528673D934D6AC00E75D98 /* Module5ApparentSkyCurriculum.swift */; };
+		B292DCFC2739A8BF58484070 /* ApsisLayoutMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8973C9AB5BFBD7AAB483ACDF /* ApsisLayoutMetrics.swift */; };
+		B2F4F58F8984C279473F95E5 /* ObservatoryMidnightThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBFF97DBEE22CCC54E3070DE /* ObservatoryMidnightThemeFactory.swift */; };
+		B3BAEF465D6941AA14DF69CC /* ConicSurfaceRayTracer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFBCFF3A620C6F085F48DD99 /* ConicSurfaceRayTracer.swift */; };
+		B45AA336619E21A3A0A47414 /* OrbitalLambertAndPhasingLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F8C6A70364A5F579F761DF /* OrbitalLambertAndPhasingLabView.swift */; };
+		BAD96948E37F89B628438FE3 /* ObservatorySettingsDossierSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 283A71382826E69660F1CDDF /* ObservatorySettingsDossierSheet.swift */; };
+		BB56228AAD4940ADFD2527C3 /* ApsisTypographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903023E4F40C587D00F9E7DC /* ApsisTypographyTokens.swift */; };
+		BCE9A3690FC4ED49EA08B6EF /* EclipseAndTidesLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5CCD9A8627F38183AB98F8 /* EclipseAndTidesLabView.swift */; };
+		BCFEFB1AE8F9BD9C8D8C5DA9 /* SpotDiagramAndAiryPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F3F4D0AA4CA3663AEC91383 /* SpotDiagramAndAiryPanelView.swift */; };
+		BDDEEF633B480AD2C1EEECCA /* AstronomyOpticsJargonLexicon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C8C308AEB178A88F942489 /* AstronomyOpticsJargonLexicon.swift */; };
+		BDE2A7C98A7280EE776E8483 /* OrbitalPhaseAndDecayLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA99E8AFB06BC0C6CABDE6D /* OrbitalPhaseAndDecayLabView.swift */; };
+		C0696A9165D16A714964131B /* FeynmanStudioModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 478438BD5EA84AE8FC5BB65C /* FeynmanStudioModels.swift */; };
+		C712ACA1ED5FB90BEF728138 /* FeynmanPedagogyVisualizers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787204B80C9F22AB2F71C4E8 /* FeynmanPedagogyVisualizers.swift */; };
+		CB72E7183A959656F6C54B72 /* CelestialLabRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D780BD8C69E5B160D75F4B7C /* CelestialLabRootView.swift */; };
+		CBA5BB9D50416A8B194B6A4B /* ApsisColorTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97954377294D986908A1E3C8 /* ApsisColorTokens.swift */; };
+		CBF5E70F560A38B5D8BA41EB /* ApsisWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C1066734E4F1C613D1C7A847 /* ApsisWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CE7FA64FE0E633AE6553066B /* ObservatoryFloatingDock.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17A34D89AFA7A65775F2231 /* ObservatoryFloatingDock.swift */; };
+		CF56537FD3855F47ACD9C4E1 /* ObservatoryRecallFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449ADD9808F5B92F695EB97C /* ObservatoryRecallFacade.swift */; };
+		D45A79E8598DFB4FAE4F29C6 /* OrbitalTelemetryInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3861AEA7E30BE82862030E41 /* OrbitalTelemetryInspectorView.swift */; };
+		D78AF2DC1B7845B291C65437 /* OpticalEyepieceFOVSimulatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0775C28310AA4A26B4FF047 /* OpticalEyepieceFOVSimulatorView.swift */; };
+		D79E1563C09EA2913C01184B /* DomainEventBus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30CB0C9CADA486D27EDD4B59 /* DomainEventBus.swift */; };
+		DBF62DF06ADF776DD59DA9BF /* FeynmanDomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABFD629A24AC488C1746F39B /* FeynmanDomainModels.swift */; };
+		DC61885257B81D9D873DCE71 /* CelestialLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062B979B605317A4772FA986 /* CelestialLabViewModel.swift */; };
+		DEB3E234B4380F9F40921A97 /* AppGroupWidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD563D92C6CF3E4AE6C39D5 /* AppGroupWidgetBridge.swift */; };
+		DF08B416AC452A232F472083 /* OrbitalEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9078B648739F82FC042C7E /* OrbitalEngineTests.swift */; };
+		DF42AECA31F943D47D152785 /* SeasonsAndAnalemmaLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 931EE9DC4FBBE05E421934CA /* SeasonsAndAnalemmaLabView.swift */; };
+		E153F8913AFE38A8FD87B2C9 /* ApsisTypographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903023E4F40C587D00F9E7DC /* ApsisTypographyTokens.swift */; };
+		E206D93932C154A1F97393F1 /* NextTeachBackWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D0C19D58D4D83E6AE5DAAB /* NextTeachBackWidget.swift */; };
+		E2826A82AF9FD58E33E43569 /* WidgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44D322289E4447BF3FC16B9 /* WidgetModels.swift */; };
+		E295C09F868E1C12EC724634 /* FeynmanStageStepperHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776C87AFD4894F922D738D34 /* FeynmanStageStepperHeaderView.swift */; };
+		E355C988956B759B43CF4D5C /* InstrumentBezelDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00B2999809954780D590FFB /* InstrumentBezelDecorator.swift */; };
+		E453B1A3DEB4382CB4D554DB /* ApsisColorTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97954377294D986908A1E3C8 /* ApsisColorTokens.swift */; };
+		E49DF6AB6581BB315FF6A4AF /* ModuleMasteryAnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2A76E22FBB892A20551D78 /* ModuleMasteryAnalyticsView.swift */; };
+		EC16B20B325C018F27AC2C28 /* ApsisCurriculumCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F290A72F9F1C25EDD1BEBFBB /* ApsisCurriculumCatalog.swift */; };
+		ED91CB7B27FA24BEBC278387 /* MathVectorTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75FBD54CFF94C720E24B3A07 /* MathVectorTypes.swift */; };
+		EDCF0E699D2AF4305D33B73C /* ArchitectureAndPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB4B47D67BB23DD7747B89BD /* ArchitectureAndPersistenceTests.swift */; };
+		EF410179E2FBF83BEF65D0AA /* RecallScheduleListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816D548C730ADF274E5B1A58 /* RecallScheduleListView.swift */; };
+		EF8CAD9BDEAA9C76F98580D5 /* ApsisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8910FD301F00A8B0358FF0AB /* ApsisApp.swift */; };
+		F0B501019ED8E243FCB44C74 /* EphemerisIvoryThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA381C554BB8D9A210CA388 /* EphemerisIvoryThemeFactory.swift */; };
+		F0FFEC5E744B152FA74C98BC /* OpticsBenchFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B3195EB966618AE8B2AE8E /* OpticsBenchFacade.swift */; };
+		F2BFC81B2A5A767AA3783F21 /* OrbitalWorkbenchModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 113BF7188A34A7F23098DB4D /* OrbitalWorkbenchModels.swift */; };
+		F2FCF08F78B06255FA5048FF /* ApsisThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7DD9368C2387AB41A51362 /* ApsisThemeFactory.swift */; };
+		FEFDAF1E1A1F986B243F3125 /* FaultHazardBeaconDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44602FF7BAC0F2E393A34F8F /* FaultHazardBeaconDecorator.swift */; };
+		FFE6E9B37747C8B6677937BC /* InMemoryObservatoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C126B1B27869E5DA822763DF /* InMemoryObservatoryRepository.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		34E85E78C61D20F89EB5D9AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3248AD34C8945A54FB1FB43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 74ACA4612C56DA0BD096464B;
+			remoteInfo = Apsis;
+		};
+		6E198F8EA7F343EFFEE1DDCA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3248AD34C8945A54FB1FB43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70F34D28E7B2FAD229C40ACE;
+			remoteInfo = ApsisWidgetExtension;
+		};
+		E1A7BA975CF4613E6203CFA7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3248AD34C8945A54FB1FB43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 74ACA4612C56DA0BD096464B;
+			remoteInfo = Apsis;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		570600A006C39DA02F3BB6C1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CBF5E70F560A38B5D8BA41EB /* ApsisWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		062B979B605317A4772FA986 /* CelestialLabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLabViewModel.swift; sourceTree = "<group>"; };
+		0886FC5FE97E8D6BD347F5E6 /* SensoryEngines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryEngines.swift; sourceTree = "<group>"; };
+		0926186512736F7398E67472 /* ApsisAppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisAppCoordinator.swift; sourceTree = "<group>"; };
+		09C87177066676BF30386919 /* OrbitalIntegrators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalIntegrators.swift; sourceTree = "<group>"; };
+		0FFFCF90D1EAAAFCC3D1DDCD /* OpticsLabRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsLabRootView.swift; sourceTree = "<group>"; };
+		1001AFA3B66FE306F9CE83D0 /* OrbitalCanvasRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalCanvasRenderer.swift; sourceTree = "<group>"; };
+		113BF7188A34A7F23098DB4D /* OrbitalWorkbenchModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalWorkbenchModels.swift; sourceTree = "<group>"; };
+		116CF667A15DAD6A3D52B48D /* SkyDomeInspectionAndCatalogViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyDomeInspectionAndCatalogViews.swift; sourceTree = "<group>"; };
+		1377C713080B673B90D2F36C /* FeynmanCoachingFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanCoachingFacade.swift; sourceTree = "<group>"; };
+		145155A2BE721DD9EE75BD9F /* OpticsBenchCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsBenchCanvasView.swift; sourceTree = "<group>"; };
+		1580979A2EBBF30527089FA3 /* ApsisCommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisCommandPaletteView.swift; sourceTree = "<group>"; };
+		190C6AE9CB022DD979DDBAD3 /* ApsisDependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisDependencyContainer.swift; sourceTree = "<group>"; };
+		192071CB1EDB09EE854A4413 /* OrbitalMasteryWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalMasteryWidget.swift; sourceTree = "<group>"; };
+		197D98E1BC0EEA188F4C00EC /* AstrodynamicsManeuverPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstrodynamicsManeuverPlanner.swift; sourceTree = "<group>"; };
+		1C9354049001FDF1A9BA5F5D /* SkyDomeCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyDomeCanvasView.swift; sourceTree = "<group>"; };
+		1CAA3C159A55A118E80A74B8 /* RecallCardSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallCardSessionView.swift; sourceTree = "<group>"; };
+		22E28CFF63C1028E870B37DE /* CelestialGeometryFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialGeometryFacade.swift; sourceTree = "<group>"; };
+		237EBCB49A087C04BCEF9B61 /* AtlasCurriculumTracksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasCurriculumTracksView.swift; sourceTree = "<group>"; };
+		243D856E59B917C4800B303B /* DailyIntuitionWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyIntuitionWidget.swift; sourceTree = "<group>"; };
+		265135629269B02B66C2C98D /* ApsisRootShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisRootShellView.swift; sourceTree = "<group>"; };
+		26F64FCC3085AD1271B226CB /* TelemetryReadoutBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryReadoutBadge.swift; sourceTree = "<group>"; };
+		27E88F97F0EBC0991265EC22 /* OrbitalWorkbenchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalWorkbenchViewModel.swift; sourceTree = "<group>"; };
+		283A71382826E69660F1CDDF /* ObservatorySettingsDossierSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatorySettingsDossierSheet.swift; sourceTree = "<group>"; };
+		28E6D43B57B75FC8A3F6739F /* SplitMix64Generator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitMix64Generator.swift; sourceTree = "<group>"; };
+		292DC1A57869C79F107F4092 /* CalibrationReliabilityCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationReliabilityCanvasView.swift; sourceTree = "<group>"; };
+		2B9078B648739F82FC042C7E /* OrbitalEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalEngineTests.swift; sourceTree = "<group>"; };
+		30CB0C9CADA486D27EDD4B59 /* DomainEventBus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEventBus.swift; sourceTree = "<group>"; };
+		32A46D2DB80585B0F3456141 /* ObservatoryCanvasDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryCanvasDecorator.swift; sourceTree = "<group>"; };
+		32B6DAB5DA24A0D81993617C /* ApsisGlowDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisGlowDecorator.swift; sourceTree = "<group>"; };
+		354F2B8FE2FE23A977061022 /* Module4MoonTidesEclipsesCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module4MoonTidesEclipsesCurriculum.swift; sourceTree = "<group>"; };
+		3719C7B3F24CAE4477F1E8EE /* ApsisLaunchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisLaunchUITests.swift; sourceTree = "<group>"; };
+		37528673D934D6AC00E75D98 /* Module5ApparentSkyCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module5ApparentSkyCurriculum.swift; sourceTree = "<group>"; };
+		3861AEA7E30BE82862030E41 /* OrbitalTelemetryInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalTelemetryInspectorView.swift; sourceTree = "<group>"; };
+		38E9D98A16C35B821DEFE136 /* CommandHistoryStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandHistoryStack.swift; sourceTree = "<group>"; };
+		38F863058636ED9CBAE706DE /* DailyCosmicIntuitionHeroCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCosmicIntuitionHeroCard.swift; sourceTree = "<group>"; };
+		3E275B3A3353AB95F122CC7C /* ClockAndError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockAndError.swift; sourceTree = "<group>"; };
+		3E2A76E22FBB892A20551D78 /* ModuleMasteryAnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleMasteryAnalyticsView.swift; sourceTree = "<group>"; };
+		3F256B3A9DF7ACD3FF8A9421 /* OrbitalCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalCanvasView.swift; sourceTree = "<group>"; };
+		3F3F4D0AA4CA3663AEC91383 /* SpotDiagramAndAiryPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotDiagramAndAiryPanelView.swift; sourceTree = "<group>"; };
+		40A98C529B9DD6ED1E9B3823 /* ApsisWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisWidgetBundle.swift; sourceTree = "<group>"; };
+		44602FF7BAC0F2E393A34F8F /* FaultHazardBeaconDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaultHazardBeaconDecorator.swift; sourceTree = "<group>"; };
+		449ADD9808F5B92F695EB97C /* ObservatoryRecallFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryRecallFacade.swift; sourceTree = "<group>"; };
+		4760CC375CACC1F7A5110E7F /* ExpandedStarAndPlanetaryCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpandedStarAndPlanetaryCatalog.swift; sourceTree = "<group>"; };
+		478438BD5EA84AE8FC5BB65C /* FeynmanStudioModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanStudioModels.swift; sourceTree = "<group>"; };
+		47D0C19D58D4D83E6AE5DAAB /* NextTeachBackWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextTeachBackWidget.swift; sourceTree = "<group>"; };
+		49B8F50D9658111F0BDE6225 /* FeynmanStudioRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanStudioRootView.swift; sourceTree = "<group>"; };
+		4B9DAFAA66645A9060F5D7FC /* KeplerSolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeplerSolver.swift; sourceTree = "<group>"; };
+		4D5CCD9A8627F38183AB98F8 /* EclipseAndTidesLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EclipseAndTidesLabView.swift; sourceTree = "<group>"; };
+		4F3BFD10885B5D05742A8F0E /* CelestialLabInspectorPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLabInspectorPanels.swift; sourceTree = "<group>"; };
+		51C29993BEC162075D5550FD /* RecallAnalyticsRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallAnalyticsRootView.swift; sourceTree = "<group>"; };
+		540E09D03DBE1AC9D49D2854 /* FeynmanClarityDiagnosticEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanClarityDiagnosticEngine.swift; sourceTree = "<group>"; };
+		54E70EC7E0C3440C3587164A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		5C72C206C20AE22BEEFE1074 /* ObservatorySettingsFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatorySettingsFacade.swift; sourceTree = "<group>"; };
+		5CD0E10A3C6011C28A2EE65B /* AstrodynamicsTransferLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstrodynamicsTransferLabView.swift; sourceTree = "<group>"; };
+		5DE2BFA3AFDC3D7F92EA119F /* ReticleScaleDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReticleScaleDecorator.swift; sourceTree = "<group>"; };
+		5F17B01280594BEB766E0484 /* IntuitionBetAndSimulationStageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntuitionBetAndSimulationStageViews.swift; sourceTree = "<group>"; };
+		5F4D056AF752D891DBCB3D68 /* CelestialCanvasDrawingUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialCanvasDrawingUtilities.swift; sourceTree = "<group>"; };
+		5FA381C554BB8D9A210CA388 /* EphemerisIvoryThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EphemerisIvoryThemeFactory.swift; sourceTree = "<group>"; };
+		64B94B30F1E3E54D5C700A80 /* OrbitalDialControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalDialControl.swift; sourceTree = "<group>"; };
+		658DB32E9A5C5A30C01C6609 /* OpticsEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsEngineTests.swift; sourceTree = "<group>"; };
+		663DE16FAEEE28D7F5E4E0FD /* OpticalInstrumentPresets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalInstrumentPresets.swift; sourceTree = "<group>"; };
+		66B073F20D10A9A36BFA750D /* FeynmanMasteryStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanMasteryStateMachine.swift; sourceTree = "<group>"; };
+		67A7E557ACD02111E0866941 /* OpticalMtfAndSpotHistogramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalMtfAndSpotHistogramView.swift; sourceTree = "<group>"; };
+		6CD563D92C6CF3E4AE6C39D5 /* AppGroupWidgetBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupWidgetBridge.swift; sourceTree = "<group>"; };
+		6DE37D103A6877B44ED6535A /* SeasonsAndInsolationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonsAndInsolationEngine.swift; sourceTree = "<group>"; };
+		6FC446DC19E88AA1A49C644F /* LunarEclipseAndTidesEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarEclipseAndTidesEngine.swift; sourceTree = "<group>"; };
+		6FCBF217796C5B410230212A /* ObservatoryProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryProtocols.swift; sourceTree = "<group>"; };
+		7057D32485E625145F2EDC16 /* CelestialCoordinateAndProjectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialCoordinateAndProjectionEngine.swift; sourceTree = "<group>"; };
+		70B0D0932A9F67394B66862E /* OrbitalWorkbenchRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalWorkbenchRootView.swift; sourceTree = "<group>"; };
+		742A093E528456A356FB175E /* TeachBackStudioViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeachBackStudioViews.swift; sourceTree = "<group>"; };
+		745B3A8D2FCB612F10ABEDE4 /* EmptyObservatoryStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyObservatoryStateView.swift; sourceTree = "<group>"; };
+		75FBD54CFF94C720E24B3A07 /* MathVectorTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathVectorTypes.swift; sourceTree = "<group>"; };
+		76B5125C3605AB0F07D66102 /* RecallAnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallAnalyticsViewModel.swift; sourceTree = "<group>"; };
+		776C87AFD4894F922D738D34 /* FeynmanStageStepperHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanStageStepperHeaderView.swift; sourceTree = "<group>"; };
+		77F8C6A70364A5F579F761DF /* OrbitalLambertAndPhasingLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalLambertAndPhasingLabView.swift; sourceTree = "<group>"; };
+		787204B80C9F22AB2F71C4E8 /* FeynmanPedagogyVisualizers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanPedagogyVisualizers.swift; sourceTree = "<group>"; };
+		7902351C1FBC50339AB61AA1 /* ObservatoryAtlasRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryAtlasRootView.swift; sourceTree = "<group>"; };
+		790F0B3DAE9AAC62B9C086E6 /* ParaxialABCDAndAberrationAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParaxialABCDAndAberrationAnalyzer.swift; sourceTree = "<group>"; };
+		7A4C0D081B2A468347BC35C1 /* RetrogradeAndFaultLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetrogradeAndFaultLabView.swift; sourceTree = "<group>"; };
+		7B467482E60AE65354C4F809 /* MasteryConstellationCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasteryConstellationCanvasView.swift; sourceTree = "<group>"; };
+		7BE21677260EAEF376360C56 /* ApsisWidgetTimelineSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisWidgetTimelineSupport.swift; sourceTree = "<group>"; };
+		7C12402379C7302E850DDDEB /* AudienceRubricStrategies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceRubricStrategies.swift; sourceTree = "<group>"; };
+		80354F5F544151574DBFD1F4 /* OpticalWavefrontAndRayFanPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalWavefrontAndRayFanPanelView.swift; sourceTree = "<group>"; };
+		816D548C730ADF274E5B1A58 /* RecallScheduleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallScheduleListView.swift; sourceTree = "<group>"; };
+		8225649360CA472E397F1BB2 /* SellmeierDispersionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SellmeierDispersionCatalog.swift; sourceTree = "<group>"; };
+		84BA58AE6A27C1B7286654E8 /* DeltaVThrottleSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeltaVThrottleSlider.swift; sourceTree = "<group>"; };
+		84D088A6632F1822D62C6207 /* Apsis.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Apsis.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8910FD301F00A8B0358FF0AB /* ApsisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisApp.swift; sourceTree = "<group>"; };
+		8965EBCCA9ABCD847CDE446C /* CelestialDomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialDomainModels.swift; sourceTree = "<group>"; };
+		8973C9AB5BFBD7AAB483ACDF /* ApsisLayoutMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisLayoutMetrics.swift; sourceTree = "<group>"; };
+		89E8D4DD7CC4E7AEC94DEF2F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		903023E4F40C587D00F9E7DC /* ApsisTypographyTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisTypographyTokens.swift; sourceTree = "<group>"; };
+		90437ED4E6A4523A0B15906C /* OrbitalDomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalDomainModels.swift; sourceTree = "<group>"; };
+		931EE9DC4FBBE05E421934CA /* SeasonsAndAnalemmaLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonsAndAnalemmaLabView.swift; sourceTree = "<group>"; };
+		94C8C308AEB178A88F942489 /* AstronomyOpticsJargonLexicon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstronomyOpticsJargonLexicon.swift; sourceTree = "<group>"; };
+		97954377294D986908A1E3C8 /* ApsisColorTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisColorTokens.swift; sourceTree = "<group>"; };
+		9843A5ED26677C14E6373B75 /* RecallAnalyticsPresentationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallAnalyticsPresentationModels.swift; sourceTree = "<group>"; };
+		9939BCBE8A341C3F256D5A9A /* AdaptiveWorkbenchChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveWorkbenchChrome.swift; sourceTree = "<group>"; };
+		9E33FAB9C4F973E667CD4DDF /* AtomicFileObservatoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtomicFileObservatoryRepository.swift; sourceTree = "<group>"; };
+		A50F8C066C641754D8E67375 /* ObservatoryAlmanacAndHighlightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryAlmanacAndHighlightsView.swift; sourceTree = "<group>"; };
+		A546FC4A67A0673880BE63D6 /* ApsisTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ApsisTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5E478C1B6CE5C9695BB05D0 /* OpticsLabModelsAndFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsLabModelsAndFormatters.swift; sourceTree = "<group>"; };
+		A6AEF20FAD08DFD4C0EA7297 /* ApsisObservatoryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisObservatoryUITests.swift; sourceTree = "<group>"; };
+		AA8F31C9FD35A25DE73D85F7 /* FeynmanAndCurriculumTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanAndCurriculumTests.swift; sourceTree = "<group>"; };
+		AB4B47D67BB23DD7747B89BD /* ArchitectureAndPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchitectureAndPersistenceTests.swift; sourceTree = "<group>"; };
+		ABFD629A24AC488C1746F39B /* FeynmanDomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanDomainModels.swift; sourceTree = "<group>"; };
+		AC56CB2E4C3B8DDD9AB7552F /* Module1KeplerianOrbitsCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module1KeplerianOrbitsCurriculum.swift; sourceTree = "<group>"; };
+		AD8FA38BBB70950677C0CD77 /* AtlasSearchAndRoadmapModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasSearchAndRoadmapModels.swift; sourceTree = "<group>"; };
+		AE1F4CAD85D4F74E57595C13 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		AFADE8595C9C160BE94123E5 /* RocketStagingAndEnergyDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RocketStagingAndEnergyDrawerView.swift; sourceTree = "<group>"; };
+		AFD6B1FC57C76EF374132D84 /* FeynmanStudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanStudioViewModel.swift; sourceTree = "<group>"; };
+		B059EC9749CD68910D9FD141 /* FaultAutopsyStageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaultAutopsyStageView.swift; sourceTree = "<group>"; };
+		B17A34D89AFA7A65775F2231 /* ObservatoryFloatingDock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryFloatingDock.swift; sourceTree = "<group>"; };
+		B39BD7569B1F5E09E6BB5090 /* Module3SeasonsGeometryCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module3SeasonsGeometryCurriculum.swift; sourceTree = "<group>"; };
+		B845AA10ED64A8A7F2909EE3 /* OrbitalSimulationFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalSimulationFacade.swift; sourceTree = "<group>"; };
+		B8C7EB7D476F7B5B17BB6FB2 /* OfflineMorphologyAndTokenizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineMorphologyAndTokenizer.swift; sourceTree = "<group>"; };
+		BBFF97DBEE22CCC54E3070DE /* ObservatoryMidnightThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryMidnightThemeFactory.swift; sourceTree = "<group>"; };
+		BCFAC3A3EA987DE1E5089395 /* ManeuverBurnConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManeuverBurnConsoleView.swift; sourceTree = "<group>"; };
+		BDDD1CA39D40BCECA9167CBD /* ApsisAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisAppIntents.swift; sourceTree = "<group>"; };
+		BE33424B729F2E473D22D9B8 /* RecallForgettingCurveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallForgettingCurveView.swift; sourceTree = "<group>"; };
+		C0775C28310AA4A26B4FF047 /* OpticalEyepieceFOVSimulatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalEyepieceFOVSimulatorView.swift; sourceTree = "<group>"; };
+		C1066734E4F1C613D1C7A847 /* ApsisWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ApsisWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C126B1B27869E5DA822763DF /* InMemoryObservatoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InMemoryObservatoryRepository.swift; sourceTree = "<group>"; };
+		C2B3195EB966618AE8B2AE8E /* OpticsBenchFacade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsBenchFacade.swift; sourceTree = "<group>"; };
+		C59F859903E36C3C199837FE /* OpticalGlassCatalogAndAbbeMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalGlassCatalogAndAbbeMapView.swift; sourceTree = "<group>"; };
+		C90D60C7E6C6C7819F48F6C2 /* AtlasSearchAndSpecimensView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasSearchAndSpecimensView.swift; sourceTree = "<group>"; };
+		C9313C3B2F451435CDEACC37 /* ClarityRingGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClarityRingGauge.swift; sourceTree = "<group>"; };
+		CE7DF1329B2B108A4D523F1C /* FeynmanInspectorPanelViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeynmanInspectorPanelViews.swift; sourceTree = "<group>"; };
+		CF80603535DD26B516A29D04 /* CelestialLabStateModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLabStateModels.swift; sourceTree = "<group>"; };
+		D5F69E5D71447A4D9BF82D59 /* OpticsLabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsLabViewModel.swift; sourceTree = "<group>"; };
+		D65FD6C48F126EB2F9B6E295 /* TsiolkovskyAndEnergyAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TsiolkovskyAndEnergyAnalyzer.swift; sourceTree = "<group>"; };
+		D780BD8C69E5B160D75F4B7C /* CelestialLabRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLabRootView.swift; sourceTree = "<group>"; };
+		DA7DD9368C2387AB41A51362 /* ApsisThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisThemeFactory.swift; sourceTree = "<group>"; };
+		DAA99E8AFB06BC0C6CABDE6D /* OrbitalPhaseAndDecayLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalPhaseAndDecayLabView.swift; sourceTree = "<group>"; };
+		DCF6A6295A7C7424C9771B76 /* Module2SpaceflightManeuversCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module2SpaceflightManeuversCurriculum.swift; sourceTree = "<group>"; };
+		DF9B77613A8C71CA5998C217 /* FSRSSchedulerAndCalibrationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRSSchedulerAndCalibrationEngine.swift; sourceTree = "<group>"; };
+		DFBCFF3A620C6F085F48DD99 /* ConicSurfaceRayTracer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConicSurfaceRayTracer.swift; sourceTree = "<group>"; };
+		E075D8DB48AFE3A0E2461C1C /* ApsisUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ApsisUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E41AB4F66AB5C0DDADBD871D /* InlineHighlightedProseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InlineHighlightedProseView.swift; sourceTree = "<group>"; };
+		E44D322289E4447BF3FC16B9 /* WidgetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetModels.swift; sourceTree = "<group>"; };
+		E9E5F371855B198BE0FEECAD /* Module6TelescopesOpticsCurriculum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module6TelescopesOpticsCurriculum.swift; sourceTree = "<group>"; };
+		ED804AC2862A9E77A4A73269 /* CelestialGeometryEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialGeometryEngineTests.swift; sourceTree = "<group>"; };
+		F00B2999809954780D590FFB /* InstrumentBezelDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentBezelDecorator.swift; sourceTree = "<group>"; };
+		F1F8B9BDDE340B39C94BB27B /* PrecisionSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrecisionSegmentedControl.swift; sourceTree = "<group>"; };
+		F290A72F9F1C25EDD1BEBFBB /* ApsisCurriculumCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApsisCurriculumCatalog.swift; sourceTree = "<group>"; };
+		F627CFE691CCA609D344C403 /* RecallAndSettingsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallAndSettingsModels.swift; sourceTree = "<group>"; };
+		FA137C1681A5795CF5EBDBDE /* OpticalPrescriptionInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalPrescriptionInspectorView.swift; sourceTree = "<group>"; };
+		FB7C18678DF30756C992C8EF /* OpticsDomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticsDomainModels.swift; sourceTree = "<group>"; };
+		FE5EACE425C7CB07BAFDEFFA /* ObservatoryAtlasViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservatoryAtlasViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00D64DAF0A00A42EE44B6B53 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				89E8D4DD7CC4E7AEC94DEF2F /* Assets.xcassets */,
+				AE1F4CAD85D4F74E57595C13 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		014560F5ABC7D6C23A91235A /* WidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				40A98C529B9DD6ED1E9B3823 /* ApsisWidgetBundle.swift */,
+				7BE21677260EAEF376360C56 /* ApsisWidgetTimelineSupport.swift */,
+				243D856E59B917C4800B303B /* DailyIntuitionWidget.swift */,
+				47D0C19D58D4D83E6AE5DAAB /* NextTeachBackWidget.swift */,
+				192071CB1EDB09EE854A4413 /* OrbitalMasteryWidget.swift */,
+				54E70EC7E0C3440C3587164A /* PrivacyInfo.xcprivacy */,
+			);
+			path = WidgetExtension;
+			sourceTree = "<group>";
+		};
+		059964A52CE35AB816396033 /* FeynmanStudio */ = {
+			isa = PBXGroup;
+			children = (
+				B059EC9749CD68910D9FD141 /* FaultAutopsyStageView.swift */,
+				CE7DF1329B2B108A4D523F1C /* FeynmanInspectorPanelViews.swift */,
+				787204B80C9F22AB2F71C4E8 /* FeynmanPedagogyVisualizers.swift */,
+				776C87AFD4894F922D738D34 /* FeynmanStageStepperHeaderView.swift */,
+				478438BD5EA84AE8FC5BB65C /* FeynmanStudioModels.swift */,
+				49B8F50D9658111F0BDE6225 /* FeynmanStudioRootView.swift */,
+				AFD6B1FC57C76EF374132D84 /* FeynmanStudioViewModel.swift */,
+				5F17B01280594BEB766E0484 /* IntuitionBetAndSimulationStageViews.swift */,
+				742A093E528456A356FB175E /* TeachBackStudioViews.swift */,
+			);
+			path = FeynmanStudio;
+			sourceTree = "<group>";
+		};
+		247089EB51622F32D1055F12 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				2C1E60024CD78B26FA92B773 /* Architecture */,
+				567C9A4CFD9A32697A20FA8B /* CelestialGeometryEngine */,
+				A46684F0C91EF8E13C4B16B8 /* Domain */,
+				497882C773D06A00F96AD274 /* FeynmanEngine */,
+				74AC18B3C4761039DA4D00F3 /* OpticsEngine */,
+				715FC7B681517367B804C2D5 /* OrbitalEngine */,
+				75BAACA3113135C5F3CA7EA2 /* Persistence */,
+				C3A7583F601FD32B7ECEDD0A /* Sensory */,
+				2826A26959A727ED430F32B9 /* WidgetBridge */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2826A26959A727ED430F32B9 /* WidgetBridge */ = {
+			isa = PBXGroup;
+			children = (
+				6CD563D92C6CF3E4AE6C39D5 /* AppGroupWidgetBridge.swift */,
+			);
+			path = WidgetBridge;
+			sourceTree = "<group>";
+		};
+		2C1E60024CD78B26FA92B773 /* Architecture */ = {
+			isa = PBXGroup;
+			children = (
+				3E275B3A3353AB95F122CC7C /* ClockAndError.swift */,
+				38E9D98A16C35B821DEFE136 /* CommandHistoryStack.swift */,
+				30CB0C9CADA486D27EDD4B59 /* DomainEventBus.swift */,
+				66B073F20D10A9A36BFA750D /* FeynmanMasteryStateMachine.swift */,
+				28E6D43B57B75FC8A3F6739F /* SplitMix64Generator.swift */,
+			);
+			path = Architecture;
+			sourceTree = "<group>";
+		};
+		315D6889E367F7FC4445EC28 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AD8FA38BBB70950677C0CD77 /* AtlasSearchAndRoadmapModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4706F42FAD7827D8AF424CA8 /* Curriculum */ = {
+			isa = PBXGroup;
+			children = (
+				F290A72F9F1C25EDD1BEBFBB /* ApsisCurriculumCatalog.swift */,
+				AC56CB2E4C3B8DDD9AB7552F /* Module1KeplerianOrbitsCurriculum.swift */,
+				DCF6A6295A7C7424C9771B76 /* Module2SpaceflightManeuversCurriculum.swift */,
+				B39BD7569B1F5E09E6BB5090 /* Module3SeasonsGeometryCurriculum.swift */,
+				354F2B8FE2FE23A977061022 /* Module4MoonTidesEclipsesCurriculum.swift */,
+				37528673D934D6AC00E75D98 /* Module5ApparentSkyCurriculum.swift */,
+				E9E5F371855B198BE0FEECAD /* Module6TelescopesOpticsCurriculum.swift */,
+			);
+			path = Curriculum;
+			sourceTree = "<group>";
+		};
+		497882C773D06A00F96AD274 /* FeynmanEngine */ = {
+			isa = PBXGroup;
+			children = (
+				94C8C308AEB178A88F942489 /* AstronomyOpticsJargonLexicon.swift */,
+				7C12402379C7302E850DDDEB /* AudienceRubricStrategies.swift */,
+				540E09D03DBE1AC9D49D2854 /* FeynmanClarityDiagnosticEngine.swift */,
+				1377C713080B673B90D2F36C /* FeynmanCoachingFacade.swift */,
+				DF9B77613A8C71CA5998C217 /* FSRSSchedulerAndCalibrationEngine.swift */,
+				449ADD9808F5B92F695EB97C /* ObservatoryRecallFacade.swift */,
+				B8C7EB7D476F7B5B17BB6FB2 /* OfflineMorphologyAndTokenizer.swift */,
+			);
+			path = FeynmanEngine;
+			sourceTree = "<group>";
+		};
+		4C2645D85E84C59775F72BAB /* RecallAnalytics */ = {
+			isa = PBXGroup;
+			children = (
+				8A62DF39541FABA763171F46 /* Models */,
+				B201499BFE26DF0D0BB8EA5C /* ViewModels */,
+				B55A25EDD5972CBDCB3FD5D8 /* Views */,
+			);
+			path = RecallAnalytics;
+			sourceTree = "<group>";
+		};
+		567C9A4CFD9A32697A20FA8B /* CelestialGeometryEngine */ = {
+			isa = PBXGroup;
+			children = (
+				7057D32485E625145F2EDC16 /* CelestialCoordinateAndProjectionEngine.swift */,
+				22E28CFF63C1028E870B37DE /* CelestialGeometryFacade.swift */,
+				4760CC375CACC1F7A5110E7F /* ExpandedStarAndPlanetaryCatalog.swift */,
+				6FC446DC19E88AA1A49C644F /* LunarEclipseAndTidesEngine.swift */,
+				6DE37D103A6877B44ED6535A /* SeasonsAndInsolationEngine.swift */,
+			);
+			path = CelestialGeometryEngine;
+			sourceTree = "<group>";
+		};
+		6C368117C9EEFF52EC53D6EB /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A94A1E99361E4A06B90FB260 /* CelestialLab */,
+				059964A52CE35AB816396033 /* FeynmanStudio */,
+				80E3949608E340D120CCF369 /* ObservatoryAtlas */,
+				F1E0B4E3AE097A1857F158E8 /* OpticsLab */,
+				B07FD1B4A00CDCD08460858E /* OrbitalWorkbench */,
+				4C2645D85E84C59775F72BAB /* RecallAnalytics */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		715FC7B681517367B804C2D5 /* OrbitalEngine */ = {
+			isa = PBXGroup;
+			children = (
+				197D98E1BC0EEA188F4C00EC /* AstrodynamicsManeuverPlanner.swift */,
+				4B9DAFAA66645A9060F5D7FC /* KeplerSolver.swift */,
+				09C87177066676BF30386919 /* OrbitalIntegrators.swift */,
+				B845AA10ED64A8A7F2909EE3 /* OrbitalSimulationFacade.swift */,
+				D65FD6C48F126EB2F9B6E295 /* TsiolkovskyAndEnergyAnalyzer.swift */,
+			);
+			path = OrbitalEngine;
+			sourceTree = "<group>";
+		};
+		72AFA55F94073850F3ABE806 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D236D441013E0252C80119CF /* App */,
+				247089EB51622F32D1055F12 /* Core */,
+				4706F42FAD7827D8AF424CA8 /* Curriculum */,
+				F6E81524AE70C3E396E1BEFC /* DesignSystem */,
+				6C368117C9EEFF52EC53D6EB /* Features */,
+				00D64DAF0A00A42EE44B6B53 /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		74AC18B3C4761039DA4D00F3 /* OpticsEngine */ = {
+			isa = PBXGroup;
+			children = (
+				DFBCFF3A620C6F085F48DD99 /* ConicSurfaceRayTracer.swift */,
+				663DE16FAEEE28D7F5E4E0FD /* OpticalInstrumentPresets.swift */,
+				C2B3195EB966618AE8B2AE8E /* OpticsBenchFacade.swift */,
+				790F0B3DAE9AAC62B9C086E6 /* ParaxialABCDAndAberrationAnalyzer.swift */,
+				8225649360CA472E397F1BB2 /* SellmeierDispersionCatalog.swift */,
+			);
+			path = OpticsEngine;
+			sourceTree = "<group>";
+		};
+		75BAACA3113135C5F3CA7EA2 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				9E33FAB9C4F973E667CD4DDF /* AtomicFileObservatoryRepository.swift */,
+				C126B1B27869E5DA822763DF /* InMemoryObservatoryRepository.swift */,
+				5C72C206C20AE22BEEFE1074 /* ObservatorySettingsFacade.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		760B43AB10DF4727CCFEE782 /* Tokens */ = {
+			isa = PBXGroup;
+			children = (
+				97954377294D986908A1E3C8 /* ApsisColorTokens.swift */,
+				8973C9AB5BFBD7AAB483ACDF /* ApsisLayoutMetrics.swift */,
+				DA7DD9368C2387AB41A51362 /* ApsisThemeFactory.swift */,
+				903023E4F40C587D00F9E7DC /* ApsisTypographyTokens.swift */,
+				5FA381C554BB8D9A210CA388 /* EphemerisIvoryThemeFactory.swift */,
+				BBFF97DBEE22CCC54E3070DE /* ObservatoryMidnightThemeFactory.swift */,
+			);
+			path = Tokens;
+			sourceTree = "<group>";
+		};
+		80E3949608E340D120CCF369 /* ObservatoryAtlas */ = {
+			isa = PBXGroup;
+			children = (
+				315D6889E367F7FC4445EC28 /* Models */,
+				89B9BA054F025FD66A92FF4D /* ViewModels */,
+				CF0F9C93F4BA41204339BAEB /* Views */,
+			);
+			path = ObservatoryAtlas;
+			sourceTree = "<group>";
+		};
+		86A4147339B3C23FD112BA48 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84D088A6632F1822D62C6207 /* Apsis.app */,
+				A546FC4A67A0673880BE63D6 /* ApsisTests.xctest */,
+				E075D8DB48AFE3A0E2461C1C /* ApsisUITests.xctest */,
+				C1066734E4F1C613D1C7A847 /* ApsisWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89B9BA054F025FD66A92FF4D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FE5EACE425C7CB07BAFDEFFA /* ObservatoryAtlasViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8A62DF39541FABA763171F46 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9843A5ED26677C14E6373B75 /* RecallAnalyticsPresentationModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		93C7AE303087C87D10E471A1 = {
+			isa = PBXGroup;
+			children = (
+				72AFA55F94073850F3ABE806 /* Sources */,
+				CF1BC0FAE9B8E3B1EC735A4B /* Tests */,
+				014560F5ABC7D6C23A91235A /* WidgetExtension */,
+				86A4147339B3C23FD112BA48 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		990A282B460E7C656866A6A6 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9939BCBE8A341C3F256D5A9A /* AdaptiveWorkbenchChrome.swift */,
+				C9313C3B2F451435CDEACC37 /* ClarityRingGauge.swift */,
+				84BA58AE6A27C1B7286654E8 /* DeltaVThrottleSlider.swift */,
+				745B3A8D2FCB612F10ABEDE4 /* EmptyObservatoryStateView.swift */,
+				E41AB4F66AB5C0DDADBD871D /* InlineHighlightedProseView.swift */,
+				B17A34D89AFA7A65775F2231 /* ObservatoryFloatingDock.swift */,
+				64B94B30F1E3E54D5C700A80 /* OrbitalDialControl.swift */,
+				F1F8B9BDDE340B39C94BB27B /* PrecisionSegmentedControl.swift */,
+				26F64FCC3085AD1271B226CB /* TelemetryReadoutBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A46684F0C91EF8E13C4B16B8 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				8965EBCCA9ABCD847CDE446C /* CelestialDomainModels.swift */,
+				ABFD629A24AC488C1746F39B /* FeynmanDomainModels.swift */,
+				75FBD54CFF94C720E24B3A07 /* MathVectorTypes.swift */,
+				6FCBF217796C5B410230212A /* ObservatoryProtocols.swift */,
+				FB7C18678DF30756C992C8EF /* OpticsDomainModels.swift */,
+				90437ED4E6A4523A0B15906C /* OrbitalDomainModels.swift */,
+				F627CFE691CCA609D344C403 /* RecallAndSettingsModels.swift */,
+				E44D322289E4447BF3FC16B9 /* WidgetModels.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		A94A1E99361E4A06B90FB260 /* CelestialLab */ = {
+			isa = PBXGroup;
+			children = (
+				5F4D056AF752D891DBCB3D68 /* CelestialCanvasDrawingUtilities.swift */,
+				4F3BFD10885B5D05742A8F0E /* CelestialLabInspectorPanels.swift */,
+				D780BD8C69E5B160D75F4B7C /* CelestialLabRootView.swift */,
+				CF80603535DD26B516A29D04 /* CelestialLabStateModels.swift */,
+				062B979B605317A4772FA986 /* CelestialLabViewModel.swift */,
+				4D5CCD9A8627F38183AB98F8 /* EclipseAndTidesLabView.swift */,
+				7A4C0D081B2A468347BC35C1 /* RetrogradeAndFaultLabView.swift */,
+				931EE9DC4FBBE05E421934CA /* SeasonsAndAnalemmaLabView.swift */,
+				1C9354049001FDF1A9BA5F5D /* SkyDomeCanvasView.swift */,
+				116CF667A15DAD6A3D52B48D /* SkyDomeInspectionAndCatalogViews.swift */,
+			);
+			path = CelestialLab;
+			sourceTree = "<group>";
+		};
+		AB24C8F5DA4CD29424179448 /* Decorators */ = {
+			isa = PBXGroup;
+			children = (
+				32B6DAB5DA24A0D81993617C /* ApsisGlowDecorator.swift */,
+				44602FF7BAC0F2E393A34F8F /* FaultHazardBeaconDecorator.swift */,
+				F00B2999809954780D590FFB /* InstrumentBezelDecorator.swift */,
+				32A46D2DB80585B0F3456141 /* ObservatoryCanvasDecorator.swift */,
+				5DE2BFA3AFDC3D7F92EA119F /* ReticleScaleDecorator.swift */,
+			);
+			path = Decorators;
+			sourceTree = "<group>";
+		};
+		B07FD1B4A00CDCD08460858E /* OrbitalWorkbench */ = {
+			isa = PBXGroup;
+			children = (
+				5CD0E10A3C6011C28A2EE65B /* AstrodynamicsTransferLabView.swift */,
+				BCFAC3A3EA987DE1E5089395 /* ManeuverBurnConsoleView.swift */,
+				1001AFA3B66FE306F9CE83D0 /* OrbitalCanvasRenderer.swift */,
+				3F256B3A9DF7ACD3FF8A9421 /* OrbitalCanvasView.swift */,
+				77F8C6A70364A5F579F761DF /* OrbitalLambertAndPhasingLabView.swift */,
+				DAA99E8AFB06BC0C6CABDE6D /* OrbitalPhaseAndDecayLabView.swift */,
+				3861AEA7E30BE82862030E41 /* OrbitalTelemetryInspectorView.swift */,
+				113BF7188A34A7F23098DB4D /* OrbitalWorkbenchModels.swift */,
+				70B0D0932A9F67394B66862E /* OrbitalWorkbenchRootView.swift */,
+				27E88F97F0EBC0991265EC22 /* OrbitalWorkbenchViewModel.swift */,
+				AFADE8595C9C160BE94123E5 /* RocketStagingAndEnergyDrawerView.swift */,
+			);
+			path = OrbitalWorkbench;
+			sourceTree = "<group>";
+		};
+		B201499BFE26DF0D0BB8EA5C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				76B5125C3605AB0F07D66102 /* RecallAnalyticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B55A25EDD5972CBDCB3FD5D8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				292DC1A57869C79F107F4092 /* CalibrationReliabilityCanvasView.swift */,
+				3E2A76E22FBB892A20551D78 /* ModuleMasteryAnalyticsView.swift */,
+				51C29993BEC162075D5550FD /* RecallAnalyticsRootView.swift */,
+				1CAA3C159A55A118E80A74B8 /* RecallCardSessionView.swift */,
+				BE33424B729F2E473D22D9B8 /* RecallForgettingCurveView.swift */,
+				816D548C730ADF274E5B1A58 /* RecallScheduleListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BD54DD610FE4C8B60DD25592 /* ApsisTests */ = {
+			isa = PBXGroup;
+			children = (
+				AB4B47D67BB23DD7747B89BD /* ArchitectureAndPersistenceTests.swift */,
+				ED804AC2862A9E77A4A73269 /* CelestialGeometryEngineTests.swift */,
+				AA8F31C9FD35A25DE73D85F7 /* FeynmanAndCurriculumTests.swift */,
+				658DB32E9A5C5A30C01C6609 /* OpticsEngineTests.swift */,
+				2B9078B648739F82FC042C7E /* OrbitalEngineTests.swift */,
+			);
+			path = ApsisTests;
+			sourceTree = "<group>";
+		};
+		C3A7583F601FD32B7ECEDD0A /* Sensory */ = {
+			isa = PBXGroup;
+			children = (
+				0886FC5FE97E8D6BD347F5E6 /* SensoryEngines.swift */,
+			);
+			path = Sensory;
+			sourceTree = "<group>";
+		};
+		CF0F9C93F4BA41204339BAEB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				237EBCB49A087C04BCEF9B61 /* AtlasCurriculumTracksView.swift */,
+				C90D60C7E6C6C7819F48F6C2 /* AtlasSearchAndSpecimensView.swift */,
+				38F863058636ED9CBAE706DE /* DailyCosmicIntuitionHeroCard.swift */,
+				7B467482E60AE65354C4F809 /* MasteryConstellationCanvasView.swift */,
+				A50F8C066C641754D8E67375 /* ObservatoryAlmanacAndHighlightsView.swift */,
+				7902351C1FBC50339AB61AA1 /* ObservatoryAtlasRootView.swift */,
+				283A71382826E69660F1CDDF /* ObservatorySettingsDossierSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CF1BC0FAE9B8E3B1EC735A4B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				BD54DD610FE4C8B60DD25592 /* ApsisTests */,
+				E79C012B761D9222070A19DF /* ApsisUITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		D236D441013E0252C80119CF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8910FD301F00A8B0358FF0AB /* ApsisApp.swift */,
+				0926186512736F7398E67472 /* ApsisAppCoordinator.swift */,
+				BDDD1CA39D40BCECA9167CBD /* ApsisAppIntents.swift */,
+				1580979A2EBBF30527089FA3 /* ApsisCommandPaletteView.swift */,
+				190C6AE9CB022DD979DDBAD3 /* ApsisDependencyContainer.swift */,
+				265135629269B02B66C2C98D /* ApsisRootShellView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E79C012B761D9222070A19DF /* ApsisUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3719C7B3F24CAE4477F1E8EE /* ApsisLaunchUITests.swift */,
+				A6AEF20FAD08DFD4C0EA7297 /* ApsisObservatoryUITests.swift */,
+			);
+			path = ApsisUITests;
+			sourceTree = "<group>";
+		};
+		F1E0B4E3AE097A1857F158E8 /* OpticsLab */ = {
+			isa = PBXGroup;
+			children = (
+				C0775C28310AA4A26B4FF047 /* OpticalEyepieceFOVSimulatorView.swift */,
+				C59F859903E36C3C199837FE /* OpticalGlassCatalogAndAbbeMapView.swift */,
+				67A7E557ACD02111E0866941 /* OpticalMtfAndSpotHistogramView.swift */,
+				FA137C1681A5795CF5EBDBDE /* OpticalPrescriptionInspectorView.swift */,
+				80354F5F544151574DBFD1F4 /* OpticalWavefrontAndRayFanPanelView.swift */,
+				145155A2BE721DD9EE75BD9F /* OpticsBenchCanvasView.swift */,
+				A5E478C1B6CE5C9695BB05D0 /* OpticsLabModelsAndFormatters.swift */,
+				0FFFCF90D1EAAAFCC3D1DDCD /* OpticsLabRootView.swift */,
+				D5F69E5D71447A4D9BF82D59 /* OpticsLabViewModel.swift */,
+				3F3F4D0AA4CA3663AEC91383 /* SpotDiagramAndAiryPanelView.swift */,
+			);
+			path = OpticsLab;
+			sourceTree = "<group>";
+		};
+		F6E81524AE70C3E396E1BEFC /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				990A282B460E7C656866A6A6 /* Components */,
+				AB24C8F5DA4CD29424179448 /* Decorators */,
+				760B43AB10DF4727CCFEE782 /* Tokens */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		70F34D28E7B2FAD229C40ACE /* ApsisWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F7AEBEA5573CC8BD2D3EAE9 /* Build configuration list for PBXNativeTarget "ApsisWidgetExtension" */;
+			buildPhases = (
+				D8C0726EB4B13B9C8ABA2E5C /* Sources */,
+				C5E914B5C4D88DBBC39863F5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ApsisWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ApsisWidgetExtension;
+			productReference = C1066734E4F1C613D1C7A847 /* ApsisWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		74ACA4612C56DA0BD096464B /* Apsis */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09E046802B65739A000F9519 /* Build configuration list for PBXNativeTarget "Apsis" */;
+			buildPhases = (
+				7C1A9D4B81CE29CE00B04B01 /* Sources */,
+				C57FCE5F4F95F09DF9B65F11 /* Resources */,
+				570600A006C39DA02F3BB6C1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				73C0C0C6EE21E66EE7D38FE9 /* PBXTargetDependency */,
+			);
+			name = Apsis;
+			packageProductDependencies = (
+			);
+			productName = Apsis;
+			productReference = 84D088A6632F1822D62C6207 /* Apsis.app */;
+			productType = "com.apple.product-type.application";
+		};
+		800D088819B67995D5F58758 /* ApsisTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 137283B6714D193387E1EBCF /* Build configuration list for PBXNativeTarget "ApsisTests" */;
+			buildPhases = (
+				881DEDC30C761D482BC191A6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DA1646A58C52BAC555D344DE /* PBXTargetDependency */,
+			);
+			name = ApsisTests;
+			packageProductDependencies = (
+			);
+			productName = ApsisTests;
+			productReference = A546FC4A67A0673880BE63D6 /* ApsisTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB481A6F13A36BF9F912BD83 /* ApsisUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 455DEC76FE3ED8575BE25E26 /* Build configuration list for PBXNativeTarget "ApsisUITests" */;
+			buildPhases = (
+				CB7CA1A2888147F2DA7BB4B3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				841A1C423D70903450103485 /* PBXTargetDependency */,
+			);
+			name = ApsisUITests;
+			packageProductDependencies = (
+			);
+			productName = ApsisUITests;
+			productReference = E075D8DB48AFE3A0E2461C1C /* ApsisUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3248AD34C8945A54FB1FB43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					EB481A6F13A36BF9F912BD83 = {
+						TestTargetID = 74ACA4612C56DA0BD096464B;
+					};
+				};
+			};
+			buildConfigurationList = 0DA18D2AD591935CA8954C5B /* Build configuration list for PBXProject "Apsis" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 93C7AE303087C87D10E471A1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86A4147339B3C23FD112BA48 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74ACA4612C56DA0BD096464B /* Apsis */,
+				800D088819B67995D5F58758 /* ApsisTests */,
+				EB481A6F13A36BF9F912BD83 /* ApsisUITests */,
+				70F34D28E7B2FAD229C40ACE /* ApsisWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C57FCE5F4F95F09DF9B65F11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2663AD2980F879D964F1E8C /* Assets.xcassets in Resources */,
+				066A2FDCB6D8EDE5C6E0758C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5E914B5C4D88DBBC39863F5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DC8C277A51C2F9810EF0722 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7C1A9D4B81CE29CE00B04B01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83CA60D733C3B7B73038F2E2 /* AdaptiveWorkbenchChrome.swift in Sources */,
+				AA6939C2432F43E843AF4B32 /* AppGroupWidgetBridge.swift in Sources */,
+				EF8CAD9BDEAA9C76F98580D5 /* ApsisApp.swift in Sources */,
+				75CB97ABF3412D3AAA8B1E2D /* ApsisAppCoordinator.swift in Sources */,
+				88B8C22912BAE10407CB669E /* ApsisAppIntents.swift in Sources */,
+				E453B1A3DEB4382CB4D554DB /* ApsisColorTokens.swift in Sources */,
+				88788511ACC8092A69EF1A80 /* ApsisCommandPaletteView.swift in Sources */,
+				EC16B20B325C018F27AC2C28 /* ApsisCurriculumCatalog.swift in Sources */,
+				4B40A66E95FE2592AC727FD7 /* ApsisDependencyContainer.swift in Sources */,
+				5C85452240E68CA8106E2168 /* ApsisGlowDecorator.swift in Sources */,
+				840BD7A3A4E3678F4999A81B /* ApsisLayoutMetrics.swift in Sources */,
+				3C87224B16372EA73D2F56D6 /* ApsisRootShellView.swift in Sources */,
+				F2FCF08F78B06255FA5048FF /* ApsisThemeFactory.swift in Sources */,
+				E153F8913AFE38A8FD87B2C9 /* ApsisTypographyTokens.swift in Sources */,
+				3301F560B953864180FF7F84 /* AstrodynamicsManeuverPlanner.swift in Sources */,
+				106C92B304EC3327A62DB9B1 /* AstrodynamicsTransferLabView.swift in Sources */,
+				BDDEEF633B480AD2C1EEECCA /* AstronomyOpticsJargonLexicon.swift in Sources */,
+				610D3EE15056685EE87AA943 /* AtlasCurriculumTracksView.swift in Sources */,
+				AE180B8C4D345FA615F8A90A /* AtlasSearchAndRoadmapModels.swift in Sources */,
+				8D5AA4AA6E0B813152D9A077 /* AtlasSearchAndSpecimensView.swift in Sources */,
+				07A7B1AFE1FD81F55BD196B1 /* AtomicFileObservatoryRepository.swift in Sources */,
+				3787F408DCF49C7587EAA7FA /* AudienceRubricStrategies.swift in Sources */,
+				574938A97C1CC677F146BA20 /* CalibrationReliabilityCanvasView.swift in Sources */,
+				44204F318B253E4C849082AA /* CelestialCanvasDrawingUtilities.swift in Sources */,
+				40C12105F62454CBEB8ACC65 /* CelestialCoordinateAndProjectionEngine.swift in Sources */,
+				3FC5C121C9392F636E8DC086 /* CelestialDomainModels.swift in Sources */,
+				17B2BCA1D35EE7DA1CC6F318 /* CelestialGeometryFacade.swift in Sources */,
+				8FECF50262CCA533512696C3 /* CelestialLabInspectorPanels.swift in Sources */,
+				CB72E7183A959656F6C54B72 /* CelestialLabRootView.swift in Sources */,
+				55A3DF98A3642E8B9D1DB56B /* CelestialLabStateModels.swift in Sources */,
+				DC61885257B81D9D873DCE71 /* CelestialLabViewModel.swift in Sources */,
+				30E4F072742423B36C882667 /* ClarityRingGauge.swift in Sources */,
+				0757A9382A1B1A17F28FB85A /* ClockAndError.swift in Sources */,
+				A5C067AAF77971AAB0B523DF /* CommandHistoryStack.swift in Sources */,
+				B3BAEF465D6941AA14DF69CC /* ConicSurfaceRayTracer.swift in Sources */,
+				3976AE14C6C30DAD9A92ED11 /* DailyCosmicIntuitionHeroCard.swift in Sources */,
+				700B067B0D548260CEF9E507 /* DeltaVThrottleSlider.swift in Sources */,
+				D79E1563C09EA2913C01184B /* DomainEventBus.swift in Sources */,
+				BCE9A3690FC4ED49EA08B6EF /* EclipseAndTidesLabView.swift in Sources */,
+				44405B49C72038B1988D9B33 /* EmptyObservatoryStateView.swift in Sources */,
+				F0B501019ED8E243FCB44C74 /* EphemerisIvoryThemeFactory.swift in Sources */,
+				A76EC0FC095FF33DF46BE207 /* ExpandedStarAndPlanetaryCatalog.swift in Sources */,
+				1E51764B7C9BC924917189EE /* FSRSSchedulerAndCalibrationEngine.swift in Sources */,
+				7B0431545573B0ADA628F0B4 /* FaultAutopsyStageView.swift in Sources */,
+				FEFDAF1E1A1F986B243F3125 /* FaultHazardBeaconDecorator.swift in Sources */,
+				43178E2148DB63CDA6AA0E7E /* FeynmanClarityDiagnosticEngine.swift in Sources */,
+				5E05375C07EBE5D2498251FC /* FeynmanCoachingFacade.swift in Sources */,
+				DBF62DF06ADF776DD59DA9BF /* FeynmanDomainModels.swift in Sources */,
+				353F109E27A7FCDA665B4D63 /* FeynmanInspectorPanelViews.swift in Sources */,
+				7E7FC1C4C251AD3EA35BCE4B /* FeynmanMasteryStateMachine.swift in Sources */,
+				C712ACA1ED5FB90BEF728138 /* FeynmanPedagogyVisualizers.swift in Sources */,
+				E295C09F868E1C12EC724634 /* FeynmanStageStepperHeaderView.swift in Sources */,
+				C0696A9165D16A714964131B /* FeynmanStudioModels.swift in Sources */,
+				4E951F663D59E0F2443F02D1 /* FeynmanStudioRootView.swift in Sources */,
+				904A1CE8B08C203C217255C4 /* FeynmanStudioViewModel.swift in Sources */,
+				FFE6E9B37747C8B6677937BC /* InMemoryObservatoryRepository.swift in Sources */,
+				762080B1C5A1AD0CFF6BBD48 /* InlineHighlightedProseView.swift in Sources */,
+				E355C988956B759B43CF4D5C /* InstrumentBezelDecorator.swift in Sources */,
+				2424959BFA60549FCB2CDD64 /* IntuitionBetAndSimulationStageViews.swift in Sources */,
+				28D0AB8F1894BB09B9EACD66 /* KeplerSolver.swift in Sources */,
+				AA4DA745B890ABF8B22EB2DD /* LunarEclipseAndTidesEngine.swift in Sources */,
+				987A0ED89CDD6BAB9701F31F /* ManeuverBurnConsoleView.swift in Sources */,
+				3A500584B7E05DF5A97CAA1E /* MasteryConstellationCanvasView.swift in Sources */,
+				ED91CB7B27FA24BEBC278387 /* MathVectorTypes.swift in Sources */,
+				2F1ADF62810C4F10CC5FF482 /* Module1KeplerianOrbitsCurriculum.swift in Sources */,
+				79CB28EA8ACC0BB30F7C2854 /* Module2SpaceflightManeuversCurriculum.swift in Sources */,
+				9062AD0F0A687B55F76D975B /* Module3SeasonsGeometryCurriculum.swift in Sources */,
+				7EB183A580B69E7F6C90C482 /* Module4MoonTidesEclipsesCurriculum.swift in Sources */,
+				B1B0123C4E3EE98F9343CA9C /* Module5ApparentSkyCurriculum.swift in Sources */,
+				2951561198E7A54A081DA063 /* Module6TelescopesOpticsCurriculum.swift in Sources */,
+				E49DF6AB6581BB315FF6A4AF /* ModuleMasteryAnalyticsView.swift in Sources */,
+				45597E6B0A61C71FD691BC44 /* ObservatoryAlmanacAndHighlightsView.swift in Sources */,
+				06359D895C4E9D4B5F831914 /* ObservatoryAtlasRootView.swift in Sources */,
+				58F1AEE8B9A0D7A4A6ACB41E /* ObservatoryAtlasViewModel.swift in Sources */,
+				A7F4B617CC227A6D801D4ACB /* ObservatoryCanvasDecorator.swift in Sources */,
+				CE7FA64FE0E633AE6553066B /* ObservatoryFloatingDock.swift in Sources */,
+				4AD7F685D9A9047FDDFA9598 /* ObservatoryMidnightThemeFactory.swift in Sources */,
+				11C2B7C97A38E142BAFAAE83 /* ObservatoryProtocols.swift in Sources */,
+				CF56537FD3855F47ACD9C4E1 /* ObservatoryRecallFacade.swift in Sources */,
+				BAD96948E37F89B628438FE3 /* ObservatorySettingsDossierSheet.swift in Sources */,
+				7EE9F1B2FA3A1FEAB5B758C7 /* ObservatorySettingsFacade.swift in Sources */,
+				8DD6891AC2CC377A6821287F /* OfflineMorphologyAndTokenizer.swift in Sources */,
+				D78AF2DC1B7845B291C65437 /* OpticalEyepieceFOVSimulatorView.swift in Sources */,
+				A69AF6C7D496D86CE41F45C3 /* OpticalGlassCatalogAndAbbeMapView.swift in Sources */,
+				A7F74B0E93D224A1F2FEACF1 /* OpticalInstrumentPresets.swift in Sources */,
+				A390FA831E2DAA82E2CD6C16 /* OpticalMtfAndSpotHistogramView.swift in Sources */,
+				885C073CF6B52450117B65CF /* OpticalPrescriptionInspectorView.swift in Sources */,
+				ABAD1FFBF9A659B2489899CA /* OpticalWavefrontAndRayFanPanelView.swift in Sources */,
+				15E1A70E7DC19160AF6437E7 /* OpticsBenchCanvasView.swift in Sources */,
+				F0FFEC5E744B152FA74C98BC /* OpticsBenchFacade.swift in Sources */,
+				967E2C648CFD5EC5D282334D /* OpticsDomainModels.swift in Sources */,
+				3AF950C8C91F059D38D816C3 /* OpticsLabModelsAndFormatters.swift in Sources */,
+				8BA2A663A388DA64C9FB0217 /* OpticsLabRootView.swift in Sources */,
+				6A8B0529315FE628701717DB /* OpticsLabViewModel.swift in Sources */,
+				0E5DE88E718FD343DB4FD3F7 /* OrbitalCanvasRenderer.swift in Sources */,
+				17E976B235C7198753712AC4 /* OrbitalCanvasView.swift in Sources */,
+				A70734909355DE76BBE0F6E5 /* OrbitalDialControl.swift in Sources */,
+				AD3219D70EB5AE260743007E /* OrbitalDomainModels.swift in Sources */,
+				A11303FBA84AEAB930E0436D /* OrbitalIntegrators.swift in Sources */,
+				B45AA336619E21A3A0A47414 /* OrbitalLambertAndPhasingLabView.swift in Sources */,
+				BDE2A7C98A7280EE776E8483 /* OrbitalPhaseAndDecayLabView.swift in Sources */,
+				AC083451C086391D6BCDA844 /* OrbitalSimulationFacade.swift in Sources */,
+				D45A79E8598DFB4FAE4F29C6 /* OrbitalTelemetryInspectorView.swift in Sources */,
+				F2BFC81B2A5A767AA3783F21 /* OrbitalWorkbenchModels.swift in Sources */,
+				0D2C9B486BD5F92FEB816743 /* OrbitalWorkbenchRootView.swift in Sources */,
+				A8A79CD077D60584FBAC0CC8 /* OrbitalWorkbenchViewModel.swift in Sources */,
+				68B64FC3880FB61374B0FF34 /* ParaxialABCDAndAberrationAnalyzer.swift in Sources */,
+				ADC7A3E3FDCCCDEC88C750EB /* PrecisionSegmentedControl.swift in Sources */,
+				6B41198A53BB495B40E15A45 /* RecallAnalyticsPresentationModels.swift in Sources */,
+				4976E09149922B272CF469A1 /* RecallAnalyticsRootView.swift in Sources */,
+				6BE1D08F1A1952688C3ACBE5 /* RecallAnalyticsViewModel.swift in Sources */,
+				6A264CD14A928DBC6FBED6B2 /* RecallAndSettingsModels.swift in Sources */,
+				574C2990DECCAFE17243475D /* RecallCardSessionView.swift in Sources */,
+				0CB5FDC7CB1088C8EB8D459A /* RecallForgettingCurveView.swift in Sources */,
+				EF410179E2FBF83BEF65D0AA /* RecallScheduleListView.swift in Sources */,
+				8C57278494CAE69F1D14ACAE /* ReticleScaleDecorator.swift in Sources */,
+				42F2F58DD201EBE705C73A31 /* RetrogradeAndFaultLabView.swift in Sources */,
+				267591C6849F300792646A32 /* RocketStagingAndEnergyDrawerView.swift in Sources */,
+				DF42AECA31F943D47D152785 /* SeasonsAndAnalemmaLabView.swift in Sources */,
+				898BE8A61821B2939E3A6C49 /* SeasonsAndInsolationEngine.swift in Sources */,
+				21CBF40CB1A3FA03441C5DF5 /* SellmeierDispersionCatalog.swift in Sources */,
+				5CC7F11F096A538ABFBF93A0 /* SensoryEngines.swift in Sources */,
+				5ED14C3C54245098815D2201 /* SkyDomeCanvasView.swift in Sources */,
+				A756E34243B676094A660E90 /* SkyDomeInspectionAndCatalogViews.swift in Sources */,
+				5CD3E2734B28E3B7619460CC /* SplitMix64Generator.swift in Sources */,
+				BCFEFB1AE8F9BD9C8D8C5DA9 /* SpotDiagramAndAiryPanelView.swift in Sources */,
+				65ABDB068A9BD1A891FA4678 /* TeachBackStudioViews.swift in Sources */,
+				19334A5DDC3A68C345FEF36C /* TelemetryReadoutBadge.swift in Sources */,
+				9BF08C739148C575F7B7F7BB /* TsiolkovskyAndEnergyAnalyzer.swift in Sources */,
+				2421914A6A6072EB143C5FBA /* WidgetModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		881DEDC30C761D482BC191A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDCF0E699D2AF4305D33B73C /* ArchitectureAndPersistenceTests.swift in Sources */,
+				20BBBDBA6B10B93A4326DA02 /* CelestialGeometryEngineTests.swift in Sources */,
+				A1227AECFD4CCD06C20E6C26 /* FeynmanAndCurriculumTests.swift in Sources */,
+				28A09A4C08EBF925BC627157 /* OpticsEngineTests.swift in Sources */,
+				DF08B416AC452A232F472083 /* OrbitalEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB7CA1A2888147F2DA7BB4B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59335527DB14326621B4782A /* ApsisLaunchUITests.swift in Sources */,
+				26C8D435654BB9F9025A0B7D /* ApsisObservatoryUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8C0726EB4B13B9C8ABA2E5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEB3E234B4380F9F40921A97 /* AppGroupWidgetBridge.swift in Sources */,
+				CBA5BB9D50416A8B194B6A4B /* ApsisColorTokens.swift in Sources */,
+				B292DCFC2739A8BF58484070 /* ApsisLayoutMetrics.swift in Sources */,
+				55B526EAF39E3B9FC87774DB /* ApsisThemeFactory.swift in Sources */,
+				BB56228AAD4940ADFD2527C3 /* ApsisTypographyTokens.swift in Sources */,
+				79AE8100144BFEA3785F4BF2 /* ApsisWidgetBundle.swift in Sources */,
+				989CA963E7086816F5247461 /* ApsisWidgetTimelineSupport.swift in Sources */,
+				4929BA764B7D523F44C5E25F /* DailyIntuitionWidget.swift in Sources */,
+				964AF6C9507B500716712CC7 /* EphemerisIvoryThemeFactory.swift in Sources */,
+				E206D93932C154A1F97393F1 /* NextTeachBackWidget.swift in Sources */,
+				B2F4F58F8984C279473F95E5 /* ObservatoryMidnightThemeFactory.swift in Sources */,
+				5A5789D01D4968765A1CEA8D /* OrbitalMasteryWidget.swift in Sources */,
+				E2826A82AF9FD58E33E43569 /* WidgetModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		73C0C0C6EE21E66EE7D38FE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70F34D28E7B2FAD229C40ACE /* ApsisWidgetExtension */;
+			targetProxy = 6E198F8EA7F343EFFEE1DDCA /* PBXContainerItemProxy */;
+		};
+		841A1C423D70903450103485 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 74ACA4612C56DA0BD096464B /* Apsis */;
+			targetProxy = E1A7BA975CF4613E6203CFA7 /* PBXContainerItemProxy */;
+		};
+		DA1646A58C52BAC555D344DE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 74ACA4612C56DA0BD096464B /* Apsis */;
+			targetProxy = 34E85E78C61D20F89EB5D9AA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		251DB927E004D17ED91F7355 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B99EC94EAA46C1DADCE82A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Apsis;
+			};
+			name = Debug;
+		};
+		51DDF76ADB1CF73B1DB82799 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Apsis;
+			};
+			name = Release;
+		};
+		5E728DBD00B63AD00D0E7689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Sources/Resources/Apsis-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Apsis;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Apsis saves exported Orbital & Optics Observatory dossiers and diagrams to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7B194E5B9C43DA7F8799F2BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Apsis.app/Apsis";
+			};
+			name = Debug;
+		};
+		883956C3965E2E121C04CAD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8A3B1714308FAD8C2995E54C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Sources/Resources/Apsis-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Apsis;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Apsis saves exported Orbital & Optics Observatory dossiers and diagrams to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		91A33319AA4A9C0526A6ECB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Apsis Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CE083C767B607C7DA7D981EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Apsis Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB38927F95C9F914751B8A4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.apsis.observatory.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Apsis.app/Apsis";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09E046802B65739A000F9519 /* Build configuration list for PBXNativeTarget "Apsis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E728DBD00B63AD00D0E7689 /* Debug */,
+				8A3B1714308FAD8C2995E54C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0DA18D2AD591935CA8954C5B /* Build configuration list for PBXProject "Apsis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				251DB927E004D17ED91F7355 /* Debug */,
+				883956C3965E2E121C04CAD6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		137283B6714D193387E1EBCF /* Build configuration list for PBXNativeTarget "ApsisTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B194E5B9C43DA7F8799F2BC /* Debug */,
+				DB38927F95C9F914751B8A4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2F7AEBEA5573CC8BD2D3EAE9 /* Build configuration list for PBXNativeTarget "ApsisWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE083C767B607C7DA7D981EE /* Debug */,
+				91A33319AA4A9C0526A6ECB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		455DEC76FE3ED8575BE25E26 /* Build configuration list for PBXNativeTarget "ApsisUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B99EC94EAA46C1DADCE82A0 /* Debug */,
+				51DDF76ADB1CF73B1DB82799 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3248AD34C8945A54FB1FB43 /* Project object */;
+}
